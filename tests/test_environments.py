@@ -1,6 +1,6 @@
 import pytest
 from pydantic import ValidationError
-from app.services.environment_service import bump_semver, DEFAULT_ENVIRONMENTS
+from app.services.environment_service import bump_semver, _load_seed_payload, sanitize_public_config
 from app.schemas.environment import CreateEnvironmentRequest
 
 
@@ -14,17 +14,29 @@ def test_semver_bumping_rules():
 
 
 def test_default_environments_schema_integrity():
-    assert len(DEFAULT_ENVIRONMENTS) >= 3
-    slugs = [e["slug"] for e in DEFAULT_ENVIRONMENTS]
+    seed = _load_seed_payload()
+    envs = seed.get("environments", [])
+    roles = seed.get("roles", [])
+    assert len(roles) >= 6
+    assert len(envs) >= 40
+    slugs = [e["slug"] for e in envs]
     assert "finance-ap-reconciliation" in slugs
     assert "hr-candidate-screening" in slugs
+    assert "hr-disciplinary-investigation" in slugs
+    assert "hr-complaint-investigation" in slugs
     assert "sde-bug-triage" in slugs
 
-    for env in DEFAULT_ENVIRONMENTS:
+    for env in envs:
         assert "config" in env
-        assert "starter_workspace_state" in env["config"]
         assert "evaluation_rules" in env
         assert env["estimated_minutes"] >= 15
+
+
+def test_sanitize_public_config_strips_answer_keys():
+    clean = sanitize_public_config({"tasks": [], "markingGuide": {"maxPoints": 20}, "answerKey": {"a": 1}})
+    assert "tasks" in clean
+    assert "markingGuide" not in clean
+    assert "answerKey" not in clean
 
 
 def test_create_environment_validation_rejects_invalid_slug():

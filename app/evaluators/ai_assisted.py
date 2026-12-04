@@ -46,9 +46,9 @@ class AiRubricEvaluator:
     ):
         settings = get_settings()
         self.enabled = enabled if enabled is not None else settings.AI_EVALUATION_ENABLED
-        self.provider = (provider or settings.AI_PROVIDER).lower()
-        self.api_key = api_key or settings.AI_API_KEY
-        self.model = model or settings.AI_MODEL
+        self.provider = (provider or settings.effective_ai_provider).lower()
+        self.api_key = api_key or settings.effective_ai_api_key
+        self.model = model or settings.effective_ai_model
         self.timeout = timeout_seconds or settings.AI_TIMEOUT_SECONDS
         self.base_url = base_url or settings.AI_BASE_URL
 

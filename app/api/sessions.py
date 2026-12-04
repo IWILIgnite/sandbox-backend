@@ -6,6 +6,7 @@ from app.database import get_db
 from app.core.responses import ApiResponse
 from app.core.auth import AuthenticatedUser, get_current_user_or_guest
 from app.services.session_service import SessionService
+from app.services.environment_service import sanitize_public_config
 from app.schemas.session import (
     CreateSessionRequest,
     UpdateSessionStatusRequest,
@@ -39,7 +40,7 @@ async def create_or_resume_session(
             time_limit_seconds=session.time_limit_seconds,
             time_remaining_seconds=session.time_remaining_seconds,
             workspace_state=session.workspace_state,
-            environment_config=session.environment.config,
+            environment_config=sanitize_public_config(session.environment.config),
             started_at=session.started_at,
             expires_at=session.expires_at,
             completed_at=session.completed_at,
@@ -66,7 +67,7 @@ async def get_session(
             time_limit_seconds=session.time_limit_seconds,
             time_remaining_seconds=session.time_remaining_seconds,
             workspace_state=session.workspace_state,
-            environment_config=session.environment.config,
+            environment_config=sanitize_public_config(session.environment.config),
             started_at=session.started_at,
             expires_at=session.expires_at,
             completed_at=session.completed_at,

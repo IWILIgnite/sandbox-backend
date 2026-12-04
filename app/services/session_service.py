@@ -202,6 +202,8 @@ class SessionService:
             answers=answers,
             integrity_flags=flags,
             environment_slug=session.environment.slug,
+            environment_rules=session.environment.evaluation_rules,
+            environment_config=session.environment.config,
         )
 
         eval_result = SandboxEvaluationResult(

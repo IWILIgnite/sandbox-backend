@@ -6,16 +6,11 @@ from sqlalchemy.ext.asyncio import (
     create_async_engine,
 )
 from sqlalchemy.orm import DeclarativeBase
-from sqlalchemy.pool import NullPool, StaticPool
+from sqlalchemy.pool import AsyncAdaptedQueuePool, NullPool, StaticPool
 from sqlalchemy import text
 from app.config import get_settings
 
 settings = get_settings()
-
-engine_kwargs = {
-    "echo": settings.DEBUG and not settings.is_production and not settings.is_testing,
-    "future": True,
-}
 
 
 def normalize_db_url(url: Optional[str]) -> str:
@@ -37,15 +32,34 @@ def normalize_db_url(url: Optional[str]) -> str:
 
 
 db_url = normalize_db_url(settings.DATABASE_URL)
+engine_kwargs = {
+    "echo": False,
+    "future": True,
+}
+
 if "sqlite" in db_url:
     engine_kwargs["poolclass"] = StaticPool
     engine_kwargs["connect_args"] = {"check_same_thread": False}
-else:
-    # PostgreSQL (asyncpg with pgbouncer transaction pooler compatibility)
+elif ":6543" in db_url:
+    # Supabase PgBouncer transaction pooler (:6543) — NullPool lets PgBouncer own connection lifecycle
     engine_kwargs["poolclass"] = NullPool
     engine_kwargs["connect_args"] = {
-        "statement_cache_size": 0,  # Required for PgBouncer / Supabase transaction poolers
-        "timeout": 5.0,  # Fast fail on unreachable hosts (default is 60s)
+        "statement_cache_size": 0,
+        "prepared_statement_cache_size": 0,
+        "timeout": 5.0,
+    }
+else:
+    # Supabase Session Pooler (:5432) / Direct Postgres — persistent AsyncAdaptedQueuePool avoids TLS handshakes per request
+    engine_kwargs["poolclass"] = AsyncAdaptedQueuePool
+    engine_kwargs["pool_size"] = 5
+    engine_kwargs["max_overflow"] = 10
+    engine_kwargs["pool_pre_ping"] = True
+    engine_kwargs["pool_recycle"] = 300
+    engine_kwargs["pool_timeout"] = 10
+    engine_kwargs["connect_args"] = {
+        "statement_cache_size": 0,
+        "prepared_statement_cache_size": 0,
+        "timeout": 5.0,
     }
 
 engine = create_async_engine(db_url, **engine_kwargs)

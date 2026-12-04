@@ -1,6 +1,7 @@
 from app.database import Base
 from app.models.base import UUIDPrimaryKeyMixin, TimestampMixin, GUID
 from app.models.environment import SandboxEnvironment
+from app.models.role_track import SandboxRoleTrack
 from app.models.session import SandboxSession
 from app.models.event import SandboxActivityEvent
 from app.models.submission import SandboxSubmission
@@ -13,6 +14,7 @@ __all__ = [
     "UUIDPrimaryKeyMixin",
     "TimestampMixin",
     "SandboxEnvironment",
+    "SandboxRoleTrack",
     "SandboxSession",
     "SandboxActivityEvent",
     "SandboxSubmission",

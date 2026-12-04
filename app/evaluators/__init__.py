@@ -50,6 +50,10 @@ from app.evaluators.hr_interview_pipeline import (
     evaluate_interview_pipeline_submission_async,
 )
 from app.evaluators.sde import evaluate_sde_submission, evaluate_sde_submission_async
+from app.evaluators.universal_rubric import (
+    evaluate_er_workplace_submission,
+    evaluate_universal_scenario_submission,
+)
 from app.evaluators.anti_cheat import evaluate_integrity, detect_ai_markers
 from app.evaluators.ai_assisted import (
     AiRubricEvaluator,
@@ -59,16 +63,23 @@ from app.evaluators.ai_assisted import (
 )
 
 
+def _is_er_workplace_snapshot(workspace_snapshot: Dict[str, Any]) -> bool:
+    keys = {"pulledActionIds", "claimClassifications", "hearingSchedule", "selectedSanction", "keyFindingsSummary"}
+    return any(k in (workspace_snapshot or {}) for k in keys)
+
+
 def evaluate_submission(
     category: str,
     workspace_snapshot: Dict[str, Any],
     answers: Dict[str, Any],
     integrity_flags: Dict[str, Any],
     environment_slug: Optional[str] = None,
+    environment_rules: Optional[Dict[str, Any]] = None,
+    environment_config: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
     Synchronously dispatches submission evaluation to the appropriate calibrated evaluator
-    based on the environment category and slug using deterministic rubrics.
+    based on the environment category, slug, and DB evaluation_rules.
     """
     cat = (category or "").lower()
     slug = (environment_slug or "").lower()
@@ -97,7 +108,11 @@ def evaluate_submission(
     elif cat == "finance" or slug == "finance-ap-reconciliation":
         return evaluate_finance_submission(workspace_snapshot, answers, integrity_flags)
 
-    # HR Scenarios
+    # HR Scenarios (including revamped ER Workplace state vs legacy snapshot tests)
+    elif slug in ("hr-complaint-investigation", "hr-disciplinary-investigation") and _is_er_workplace_snapshot(workspace_snapshot):
+        return evaluate_er_workplace_submission(
+            slug, workspace_snapshot, answers, integrity_flags, environment_rules, environment_config
+        )
     elif slug == "hr-hiring-requirement":
         return evaluate_hiring_requirement_submission(workspace_snapshot, answers, integrity_flags)
     elif slug == "hr-interview-pipeline":
@@ -113,9 +128,15 @@ def evaluate_submission(
     elif cat == "hr" or slug == "hr-candidate-screening":
         return evaluate_hr_submission(workspace_snapshot, answers, integrity_flags)
 
-    # SDE Scenarios
-    elif cat in ["sde", "software_engineering", "engineering"]:
+    # SDE Scenarios (legacy bug-triage vs DB-backed multi-scenario engineering)
+    elif slug == "sde-bug-triage":
         return evaluate_sde_submission(workspace_snapshot, answers, integrity_flags)
+    elif cat in ["sde", "software_engineering", "engineering", "marketing", "sales", "cybersecurity"]:
+        if cat in ["sde", "software_engineering", "engineering"] and not (environment_rules or {}).get("questionKeywords"):
+            return evaluate_sde_submission(workspace_snapshot, answers, integrity_flags)
+        return evaluate_universal_scenario_submission(
+            cat, slug, workspace_snapshot, answers, integrity_flags, environment_rules, environment_config
+        )
     else:
         integrity = evaluate_integrity(answers)
         return {
@@ -137,6 +158,8 @@ async def evaluate_submission_async(
     integrity_flags: Dict[str, Any],
     environment_slug: Optional[str] = None,
     ai_evaluator: Optional[AiRubricEvaluator] = None,
+    environment_rules: Optional[Dict[str, Any]] = None,
+    environment_config: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
     Asynchronously dispatches submission evaluation with AI-assisted qualitative scoring
@@ -191,7 +214,11 @@ async def evaluate_submission_async(
             workspace_snapshot, answers, integrity_flags, ai_evaluator=ai_evaluator
         )
 
-    # HR Scenarios
+    # HR Scenarios (revamped ER Workplace vs legacy)
+    elif slug in ("hr-complaint-investigation", "hr-disciplinary-investigation") and _is_er_workplace_snapshot(workspace_snapshot):
+        return evaluate_er_workplace_submission(
+            slug, workspace_snapshot, answers, integrity_flags, environment_rules, environment_config
+        )
     elif slug == "hr-hiring-requirement":
         return await evaluate_hiring_requirement_submission_async(
             workspace_snapshot, answers, integrity_flags, ai_evaluator=ai_evaluator
@@ -221,10 +248,18 @@ async def evaluate_submission_async(
             workspace_snapshot, answers, integrity_flags, ai_evaluator=ai_evaluator
         )
 
-    # SDE Scenarios
-    elif cat in ["sde", "software_engineering", "engineering"]:
+    # SDE / Engineering / Marketing / Sales / Cybersecurity Scenarios
+    elif slug == "sde-bug-triage":
         return await evaluate_sde_submission_async(
             workspace_snapshot, answers, integrity_flags, ai_evaluator=ai_evaluator
+        )
+    elif cat in ["sde", "software_engineering", "engineering", "marketing", "sales", "cybersecurity"]:
+        if cat in ["sde", "software_engineering", "engineering"] and not (environment_rules or {}).get("questionKeywords"):
+            return await evaluate_sde_submission_async(
+                workspace_snapshot, answers, integrity_flags, ai_evaluator=ai_evaluator
+            )
+        return evaluate_universal_scenario_submission(
+            cat, slug, workspace_snapshot, answers, integrity_flags, environment_rules, environment_config
         )
     else:
         integrity = evaluate_integrity(answers)

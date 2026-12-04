@@ -12,7 +12,8 @@ from app.core.exceptions import (
     validation_exception_handler,
     generic_exception_handler,
 )
-from app.database import engine, Base, AsyncSessionLocal, check_db_health
+from sqlalchemy import text
+from app.database import engine, Base, AsyncSessionLocal, check_db_health, db_url
 from app.api.router import router as sandbox_router
 from app.services.environment_service import EnvironmentService
 
@@ -22,7 +23,6 @@ settings = get_settings()
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     setup_logging()
-    # In production or local dev, ensure schema and seed defaults
     is_test = (
         os.environ.get("ENVIRONMENT", "").lower() == "test"
         or settings.is_testing
@@ -32,6 +32,19 @@ async def lifespan(app: FastAPI):
         try:
             async with engine.begin() as conn:
                 await conn.run_sync(Base.metadata.create_all)
+                if "postgresql" in db_url:
+                    await conn.execute(
+                        text(
+                            "ALTER TABLE sandbox_environments "
+                            "ADD COLUMN IF NOT EXISTS ui_meta JSONB NOT NULL DEFAULT '{}'::jsonb"
+                        )
+                    )
+                    await conn.execute(
+                        text(
+                            "CREATE INDEX IF NOT EXISTS ix_sandbox_env_cat_active_subrole "
+                            "ON sandbox_environments (category, is_active, subrole_id)"
+                        )
+                    )
 
             async with AsyncSessionLocal() as session:
                 env_service = EnvironmentService(session)
