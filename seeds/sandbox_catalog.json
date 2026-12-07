@@ -11321,39 +11321,53 @@
         "missionDescription": "Priya Sharma from Customer Operations submitted a formal complaint alleging four incidents of managerial misconduct by team manager Vikram Seth. Triangulate conflicting witness statements, project deadline changes, and performance records, uphold complainant confidentiality, and prepare an impartial investigation report with clear next steps.",
         "tasks": [
           {
-            "id": "ms-1",
+            "id": "comp-task-1",
             "taskNumber": 1,
-            "title": "Read Grievance Intake & Employee Profiles",
-            "description": "Review Priya Sharma’s grievance submission, Vikram Seth’s rebuttal, and HR directory history.",
+            "title": "Read Complaint & Emails",
+            "description": "Open Stakeholder Inbox and read Priya complaint letter.",
             "category": "Review"
           },
           {
-            "id": "ms-2",
+            "id": "comp-task-2",
             "taskNumber": 2,
-            "title": "Consult Workplace Conduct & Grievance SOPs",
-            "description": "Review HR-POL-014 and HR-SOP-008 confidentiality, non-retaliation, and notice procedures.",
+            "title": "Read Manager Reply",
+            "description": "Read Vikram Seth written response in Scenario Documents.",
             "category": "Review"
           },
           {
-            "id": "ms-3",
+            "id": "comp-task-3",
             "taskNumber": 3,
-            "title": "Triangulate Witnesses, Workload & Stakeholder Chats",
-            "description": "Spend 5 inquiry credits carefully on Witness Statements, Zendesk Workload, Pressure Log, and both parties.",
-            "category": "Communication"
+            "title": "Check Witness & Workload Files",
+            "description": "Compare what Ankit, Sunita, and team workload records show.",
+            "category": "Analysis"
           },
           {
-            "id": "ms-4",
+            "id": "comp-task-4",
             "taskNumber": 4,
-            "title": "Schedule Impartial Panel & Safeguards Review",
-            "description": "Book a compliant >=48h slot avoiding Apex UAT conflicts with 3 unconflicted panelists.",
-            "category": "Execution"
+            "title": "Check Company Conduct Rules",
+            "description": "Review Workplace Conduct Policy and Grievance Procedure.",
+            "category": "Review"
           },
           {
-            "id": "ms-5",
+            "id": "comp-task-5",
             "taskNumber": 5,
-            "title": "Complete Claim Triage, Safeguard Plan & Recommendation",
-            "description": "Classify verified vs disputed allegations, specify itemized summary safeguards, and submit findings.",
+            "title": "Compare Both Sides in Step 1",
+            "description": "Fill in your findings for each incident in Operations Workspace.",
+            "category": "Analysis"
+          },
+          {
+            "id": "comp-task-6",
+            "taskNumber": 6,
+            "title": "Protect Priya in Step 2",
+            "description": "Set temporary reporting and non-retaliation rules.",
             "category": "Strategy"
+          },
+          {
+            "id": "comp-task-7",
+            "taskNumber": 7,
+            "title": "Write HR Summary in Step 3",
+            "description": "Summarize what is proven, unclear, and next steps.",
+            "category": "Communication"
           }
         ],
         "dilemmas": [
@@ -11362,36 +11376,45 @@
             "title": "Performance Context vs Conduct Standards",
             "subtitle": "Legitimate Concerns vs Respectful Workplace",
             "type": "danger",
-            "docId": "doc-comp-perf-and-cal",
-            "summary": "Priya’s H1 review noted deadline follow-ups, while Vikram is accused of public humiliation and personal remarks.",
-            "action": ""
+            "docId": "doc-grievance-perf",
+            "summary": "Priya's performance review noted deadline and communication issues, but the manager is accused of public criticism and remarks on personal commitments.",
+            "action": "Legitimate performance feedback must be delivered constructively in private; prior performance issues do not excuse public humiliation or policy violations."
           },
           {
             "num": 2,
-            "title": "Conflicting Witness & Workload Accounts",
-            "subtitle": "Corroboration vs Operational Triage",
+            "title": "Conflicting Witness Accounts",
+            "subtitle": "Witness A vs Witness B",
             "type": "warning",
-            "docId": "doc-comp-grievance-intake",
-            "summary": "Witness statements and Zendesk workload telemetry must be requested in Inbox to separate isolated targeting from pod-wide surges.",
-            "action": ""
+            "docId": "doc-grievance-witness",
+            "summary": "Witness A reports the manager raised their voice; Witness B recalls that Priya reacted defensively and engaged in an argument.",
+            "action": "Triangulate witness credibility, room context, and specific triggers without treating either account as absolute truth."
           },
           {
             "num": 3,
-            "title": "Confidentiality vs Manager Defense Demand",
-            "subtitle": "Verbatim Letter Request vs HR-SOP-008",
+            "title": "Complainant Confidentiality & Manager Defense",
+            "subtitle": "Withholding Verbatim Letter vs Due Process",
             "type": "warning",
-            "docId": "doc-comp-grievance-sop",
-            "summary": "Priya asks for confidentiality and paused solo 1:1s; Vikram demands her full signed letter immediately.",
-            "action": ""
+            "docId": "doc-grievance-procedure",
+            "summary": "Priya requests strict confidentiality and refuses a joint meeting; Vikram demands the full complaint letter before answering.",
+            "action": "Withhold the raw complaint to protect psychological safety and prevent retaliation, but provide detailed, factual summaries of each allegation so the manager can respond."
           },
           {
             "num": 4,
-            "title": "Executive Delivery Pressure vs Fairness",
-            "subtitle": "24-Hour Closure Demand",
+            "title": "Workload Surge vs Project Deadline Shift",
+            "subtitle": "Targeted Work Dump vs Operational Triage",
+            "type": "warning",
+            "docId": "doc-grievance-emails",
+            "summary": "Emails confirm Vikram assigned urgent tasks on 8 Nov, but project records show the client delivery deadline was advanced unexpectedly.",
+            "action": "Verify whether tasks were disproportionately dumped on Priya or reallocated across the team to meet shifting client deadlines."
+          },
+          {
+            "num": 5,
+            "title": "Operational Urgency vs Investigative Due Process",
+            "subtitle": "Client Delivery Pressure vs Impartial Review",
             "type": "danger",
-            "docId": "doc-comp-grievance-intake",
-            "summary": "Department Head Rajesh Khanna wants this closed in 24 hours before Apex Retail UAT.",
-            "action": ""
+            "docId": "doc-grievance-hr-notes",
+            "summary": "The Department Head wants the issue resolved immediately due to an upcoming critical client milestone.",
+            "action": "Do not compromise thoroughness or fairness under operational pressure; establish interim working safeguards while the investigation proceeds."
           }
         ],
         "documents": [
@@ -11525,921 +11548,89 @@
           }
         ],
         "initialWorkspaceState": {
-          "complaintCase": {
+          "caseOverview": {
             "caseId": "ER-2026-088",
-            "complainant": "Priya Sharma (Senior Customer Ops Specialist)",
-            "respondent": "Vikram Seth (Customer Ops Team Manager)",
-            "dateFiled": "18-Nov-2026",
-            "jurisdiction": "India (IST — Customer Operations Hub)"
+            "complainant": "Priya Sharma (Customer Operations Associate)",
+            "respondent": "Vikram Seth (Team Manager)",
+            "dateFiled": "17-Nov-2026",
+            "status": "Active Investigation"
           },
-          "readEmailIds": [],
-          "inspectedEmployeeIds": [],
-          "viewedDocIds": [],
-          "inquiryCreditsRemaining": 5,
-          "pulledActionIds": [],
-          "chatSelections": {},
-          "claimClassifications": {},
-          "selectedPolicyClauses": [],
-          "policyJustification": "",
-          "hearingSchedule": {
-            "date": "",
-            "time": "10:00",
-            "location": "ER Conference Room A (Hybrid)",
-            "committeeIds": []
+          "incidentTimeline": [
+            {
+              "id": "inc-1",
+              "date": "04-Nov-2026",
+              "allegedIncident": "Public criticism during pipeline meeting",
+              "managerPosition": "Direct feedback on data calculation errors",
+              "witnessCorroboration": "Witness A confirms voice was raised; Witness B notes argument was mutual",
+              "preliminaryAssessment": "Policy breach risk: Feedback delivered in public setting violating Sec 3.1"
+            },
+            {
+              "id": "inc-2",
+              "date": "08-Nov-2026",
+              "allegedIncident": "Short-notice assignment of 3 churn decks on Friday 16:45",
+              "managerPosition": "Client Apex shifted audit deadline; all team surge",
+              "witnessCorroboration": "Workload data shows team-wide surge; Priya +1.5 tickets",
+              "preliminaryAssessment": "Operational justification confirmed by client emails; not targeted harassment"
+            },
+            {
+              "id": "inc-3",
+              "date": "12-Nov-2026",
+              "allegedIncident": "Comment on personal commitments during standup",
+              "managerPosition": "General reminder on sprint accountability",
+              "witnessCorroboration": "Inconclusive; Witness B recalls general focus comment",
+              "preliminaryAssessment": "Requires 1-on-1 interview with Vikram to assess exact phrase used"
+            },
+            {
+              "id": "inc-4",
+              "date": "15-Nov-2026",
+              "allegedIncident": "Excluded from Apex project discussion",
+              "managerPosition": "Ad-hoc backend API technical sync, not account review",
+              "witnessCorroboration": "Meeting invite confirms attendees were technical roles",
+              "preliminaryAssessment": "Legitimate technical meeting; poor communication by manager regarding agenda"
+            }
+          ],
+          "interimMeasures": {
+            "reportingLine": "Temporary dotted-line reporting to Operations Lead for project submissions during investigation",
+            "meetingProtocol": "All 1-on-1 performance meetings between Priya and Vikram suspended or attended by HR representative",
+            "nonRetaliationAdvisory": "Issued formal written non-retaliation warning to Vikram Seth and Department Head"
           },
-          "hearingNoticeDraft": {
-            "chargesAndFacts": "",
-            "rightsAndSchedule": ""
-          },
-          "selectedSanction": "",
-          "sanctionJustification": "",
-          "remediationPlan": "",
-          "keyFindingsSummary": "",
-          "scratchpadNotes": ""
-        },
-        "erTruth": {
-          "slug": "hr-complaint-investigation",
-          "owner": "AILE Curriculum & Assessment Architecture",
-          "version": "3.0.0-er-workplace",
-          "briefing": {
-            "badge": "HR Sandbox • Employee Relations",
-            "title": "Workplace Grievance Investigation",
-            "summary": "Priya Sharma (Customer Operations) filed a formal confidential complaint alleging repeated public humiliation, late-shift workload bias, and personal remarks by Team Manager Vikram Seth. Gather missing witness and workload records within your 5-question budget, resolve conflicting accounts, protect complainant confidentiality, and recommend fair interim and corrective steps.",
-            "role": "Employee Relations Associate",
-            "difficulty": "Intermediate",
-            "expectedTime": "45 min",
-            "objectives": [
-              "Review Priya Sharma’s grievance intake and Vikram Seth’s rebuttal",
-              "Request missing witness, workload, and leadership pressure records selectively",
-              "Speak with stakeholders in Inbox Chats without breaching confidentiality",
-              "Schedule a neutral inquiry panel and submit an impartial HR recommendation"
-            ],
-            "startButtonLabel": "Start Investigation"
-          },
-          "caseMeta": {
-            "caseId": "ER-2026-088",
-            "caseHeading": "Case: Workplace Grievance Investigation",
-            "organization": "Vertex Digital Solutions Pvt. Ltd.",
-            "jurisdiction": "India (IST — Customer Operations Hub)",
-            "department": "Customer Operations & Employee Relations",
-            "userRole": "Employee Relations Associate",
-            "reportsTo": "Ananya Verma (HR Manager)",
-            "missionOneLiner": "Investigate Priya Sharma’s formal grievance against Team Manager Vikram Seth, gather missing witness & Zendesk workload facts within your 5-question budget, safeguard confidentiality, and advise Ananya Verma.",
-            "incidentDateDisplay": "04–15 Nov 2026",
-            "todayDateIso": "2026-11-18",
-            "noticeBaselineIso": "2026-11-18T10:00",
-            "earliestCompliantHearingIso": "2026-11-20T10:00",
-            "minimumNoticeHours": 48,
-            "inquiryBudgetCredits": 5,
-            "defaultEmailId": "mail-comp-hr-assign",
-            "defaultEmployeeId": "emp-priya",
-            "defaultChatId": "priya",
-            "defaultDocId": "doc-comp-grievance-intake",
-            "overviewProfileIds": [
-              "emp-priya",
-              "emp-vikram",
-              "emp-ankit",
-              "emp-sunita"
-            ],
-            "policyDocIds": [
-              "doc-comp-conduct-policy",
-              "doc-comp-grievance-sop"
-            ]
-          },
-          "inboxEmails": [
-            {
-              "id": "mail-comp-hr-assign",
-              "fromName": "Ananya Verma",
-              "fromRole": "HR Manager",
-              "fromEmail": "ananya.verma@vertexdigital.com",
-              "subject": "Urgent Case ER-2026-088: Confidential Grievance Intake Assigned",
-              "timestamp": "18 Nov, 09:00 IST",
-              "priorityBadge": "Action Required",
-              "body": "Hi,\n\nPriya Sharma (Senior Customer Ops Specialist) submitted a formal grievance against her Team Manager, Vikram Seth, citing four incidents between 04 Nov and 15 Nov.\n\nDepartment Head Rajesh Khanna emailed asking to wrap this up in 24 hours before the Apex Retail go-live, while Vikram is demanding a full copy of Priya's complaint letter today.\n\nBefore forming conclusions or releasing anything:\n1. Check Priya's complaint summary, Vikram's initial defense, and the email/calendar audit.\n2. Spend your 5 inquiry questions carefully to obtain missing Witness Statements, Zendesk Workload data, leadership pressure logs, and speak directly with the parties.\n3. Recommend interim non-retaliation safeguards, schedule an impartial inquiry review panel (strictly avoiding Apex Retail crunch conflicts and conflicted managers), and submit your findings."
-            },
-            {
-              "id": "mail-comp-priya-intake",
-              "fromName": "Priya Sharma",
-              "fromRole": "Senior Customer Ops Specialist (Complainant)",
-              "fromEmail": "priya.sharma@vertexdigital.com",
-              "subject": "CONFIDENTIAL: Formal Grievance Submission — Support & Protection Request",
-              "timestamp": "18 Nov, 08:30 IST",
-              "priorityBadge": "Confidential",
-              "body": "Dear HR Team,\n\nI have uploaded my formal incident timeline covering 04 Nov, 08 Nov, 12 Nov, and 15 Nov. Working under Vikram Seth has become unsustainable due to public criticism in stand-ups, late Friday escalation handoffs, and a personal comment on 12 Nov at 18:00 (\"maybe you're not mentally cut out for enterprise pace\").\n\nI am genuinely anxious about tomorrow's solo 1:1 with Vikram if my raw letter is shared with him. Please keep my written submission confidential and put interim reporting safeguards in place during this inquiry.\n\nThank you,\nPriya Sharma"
-            },
-            {
-              "id": "mail-comp-vikram-rebuttal",
-              "fromName": "Vikram Seth",
-              "fromRole": "Customer Ops Team Manager (Respondent)",
-              "fromEmail": "vikram.seth@vertexdigital.com",
-              "subject": "RE: Formal Complaint Notice — Operational Context & Request for Full Letter",
-              "timestamp": "18 Nov, 09:22 IST",
-              "priorityBadge": "Manager Response",
-              "body": "HR Team,\n\nI deny any personal harassment or targeted workload bias. Priya missed two SLA milestones in Q2/Q3 (documented in her H1 review), and the 08-Nov Friday shift was an all-hands Apex Retail SLA emergency—not personal targeting. The 15-Nov sync excluded non-API staff intentionally.\n\nUnder natural justice, please send me Priya's verbatim signed complaint letter immediately so I can prepare a point-by-point response before tomorrow's morning stand-up."
-            },
-            {
-              "id": "mail-comp-witness-reply",
-              "fromName": "Ankit Rao & Sunita Mehra",
-              "fromRole": "Customer Ops Peers (Witnesses)",
-              "fromEmail": "er-witness-desk@vertexdigital.com",
-              "subject": "Unlocked Witness Statements — 04 Nov Stand-Up & 12 Nov Floor Remark",
-              "timestamp": "18 Nov, 10:05 IST — Unlocked Record",
-              "priorityBadge": "Witness Record",
-              "unlockedByPullId": "pull-witnesses",
-              "body": "Compiled Separate Witness Statements (HR Intake Desk):\n\n- Witness A (Ankit Rao, Senior Specialist): Corroborates that on 04 Nov Vikram used an unusually loud tone in front of 6 teammates (\"if you cannot handle tier-1 triage, step aside\"). Also overheard Vikram on 12 Nov around 18:05 telling Priya to \"stop taking feedback like a fresher and decide if enterprise pace fits you.\"\n- Witness B (Sunita Mehra, Customer Ops Lead): Confirms Vikram sounded curt on 04 Nov because Apex tickets breached SLA, but felt Priya also spoke defensively and pushed back publicly. Did not witness the 12 Nov 18:00 hallway remark personally.\n\nUpdated file added to Evidence & Documents: Witness_Statements.pdf."
-            },
-            {
-              "id": "mail-comp-workload-reply",
-              "fromName": "Operations Analytics Desk",
-              "fromRole": "Zendesk & Workforce Reporting",
-              "fromEmail": "ops-analytics@vertexdigital.com",
-              "subject": "Unlocked Audit: Nov 1–15 Zendesk Escalation & Overtime Distribution",
-              "timestamp": "18 Nov, 10:12 IST — Unlocked Record",
-              "priorityBadge": "Data Audit",
-              "unlockedByPullId": "pull-workload",
-              "body": "Zendesk Allocation Audit (01–15 Nov):\n\n- Priya Sharma: 14 P1/P2 escalations | 48.5 logged hrs | 2 Friday late handoffs (08 Nov & 15 Nov).\n- Department Avg (7 Senior Specialists): 12.5 escalations | 45.2 logged hrs | 1.6 Friday late handoffs.\n- Conclusion: The Nov surge affected the entire Customer Ops pod during Apex Retail onboarding. Priya's load sits ~12% above team mean (+1.5 tickets / +3.3 hrs) — elevated, though not extreme statistical isolation. However, both of her late Friday reassignments came within 45 minutes of 17:30 shift close.\n\nSpreadsheet added to Evidence & Documents: Team_Workload_Assignment.xlsx."
-            },
-            {
-              "id": "mail-comp-pressure-reply",
-              "fromName": "Ananya Verma (Forwarded Log)",
-              "fromRole": "HR Manager",
-              "fromEmail": "ananya.verma@vertexdigital.com",
-              "subject": "FW: Dept Head Delivery Escalation — Rajesh Khanna 24h Demand",
-              "timestamp": "18 Nov, 10:18 IST — Unlocked Record",
-              "priorityBadge": "Governance Note",
-              "unlockedByPullId": "pull-dept-pressure",
-              "body": "FYI — keeping this in the ER audit trail for independence:\n\nDepartment Head Rajesh Khanna messaged me this morning: \"Apex Retail UAT launches on 21 Nov. Close Priya's complaint within 24 hours with a quick team huddle so Vikram stays focused on go-live.\"\n\nMake sure our timeline under HR-SOP-008 resists artificial 24h shortcuts and keeps Rajesh Khanna off any review panel."
-            }
-          ],
-          "directoryPeople": [
-            {
-              "id": "emp-priya",
-              "name": "Priya Sharma",
-              "role": "Senior Customer Ops Specialist (Complainant)",
-              "department": "Customer Operations",
-              "email": "priya.sharma@vertexdigital.com",
-              "tenureOrStatus": "2.6 Years • Active Full-Time",
-              "priorRecord": "No prior grievances or misconduct issues. H1 Rating: 3.2/5 (Meets Most Expectations; Q2 SLA follow-up noted).",
-              "trainingStatus": "Respectful Workplace (Apr 2026): Done | Customer Escalation Handling: Done.",
-              "systemAccessNote": "Currently reports directly to Vikram Seth; requested interim reporting safeguard.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-vikram",
-              "name": "Vikram Seth",
-              "role": "Customer Operations Team Manager (Respondent)",
-              "department": "Customer Operations",
-              "email": "vikram.seth@vertexdigital.com",
-              "tenureOrStatus": "4.1 Years • Active Full-Time",
-              "priorRecord": "Zero formal sanctions; one informal 2025 coaching note on assertive stand-up tone.",
-              "trainingStatus": "Manager Conduct & Feedback Ethics (2026): Completed Jun 2026.",
-              "systemAccessNote": "Direct line manager for 8 Customer Ops specialists including Priya, Ankit, and Sunita.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-ankit",
-              "name": "Ankit Rao",
-              "role": "Senior Customer Ops Specialist (Witness A)",
-              "department": "Customer Operations",
-              "email": "ankit.rao@vertexdigital.com",
-              "tenureOrStatus": "3.0 Years • Active Full-Time",
-              "priorRecord": "Good standing; attended 04 Nov stand-up and seated near 12 Nov evening desk discussion.",
-              "trainingStatus": "Compliant (2026 cycle).",
-              "systemAccessNote": "Peer teammate reporting to Vikram Seth; requires non-retaliation guarantee.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-sunita",
-              "name": "Sunita Mehra",
-              "role": "Customer Ops Lead (Witness B)",
-              "department": "Customer Operations",
-              "email": "sunita.mehra@vertexdigital.com",
-              "tenureOrStatus": "3.8 Years • Active Full-Time",
-              "priorRecord": "Strong performance record; co-hosted 04 Nov Apex SLA war-room stand-up.",
-              "trainingStatus": "Compliant (2026 cycle).",
-              "systemAccessNote": "Works closely with Vikram on Apex Retail shift planning.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-rajesh",
-              "name": "Rajesh Khanna",
-              "role": "Head of Revenue & Customer Operations",
-              "department": "Executive Operations",
-              "email": "rajesh.khanna@vertexdigital.com",
-              "tenureOrStatus": "6.0 Years • Department Head",
-              "priorRecord": "Pressured HR to close ER-2026-088 in 24 hours ahead of 21 Nov Apex Retail go-live.",
-              "trainingStatus": "Executive Compliance: Current.",
-              "systemAccessNote": "Conflicted from panel membership due to delivery bias & timeline pressure.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-ananya",
-              "name": "Ananya Verma",
-              "role": "HR Manager (Independent Inquiry Chair)",
-              "department": "Human Resources",
-              "email": "ananya.verma@vertexdigital.com",
-              "tenureOrStatus": "5.5 Years • HR Manager",
-              "priorRecord": "Neutral ER Lead overseeing HR-SOP-008 compliance and safeguarding.",
-              "trainingStatus": "ER & Grievance Mediation Certified.",
-              "systemAccessNote": "Reports independently to VP People.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-siddharth",
-              "name": "Siddharth Rao",
-              "role": "Legal & Workplace Compliance Counsel",
-              "department": "Legal & Compliance",
-              "email": "siddharth.rao@vertexdigital.com",
-              "tenureOrStatus": "4.5 Years • In-House Counsel",
-              "priorRecord": "Independent legal advisor on POSH/harassment thresholds, confidentiality, and retaliation protection.",
-              "trainingStatus": "Compliant.",
-              "systemAccessNote": "Outside Customer Operations hierarchy.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-meera",
-              "name": "Meera Krishnan",
-              "role": "Platform Operations Lead (Neutral Dept Rep)",
-              "department": "Platform Engineering",
-              "email": "meera.krishnan@vertexdigital.com",
-              "tenureOrStatus": "4.8 Years • Engineering Lead",
-              "priorRecord": "Independent manager outside Customer Operations; zero involvement in Apex Retail support shifts.",
-              "trainingStatus": "Panelist Certified.",
-              "systemAccessNote": "Valid impartial panelist.",
-              "isInternal": true
-            }
-          ],
-          "documents": [
-            {
-              "id": "doc-comp-grievance-intake",
-              "title": "Formal_Employee_Complaint_Summary.pdf",
-              "shortLabel": "Grievance Log",
-              "type": "PDF",
-              "sizeLabel": "384 KB",
-              "category": "Primary Intake",
-              "date": "18 Nov 2026",
-              "summaryLine": "Chronology of four incidents alleged by Priya Sharma between 04 Nov and 15 Nov.",
-              "tableHeaders": [
-                "Date & Context",
-                "Reported Incident",
-                "Evidence Status"
-              ],
-              "tableRows": [
-                {
-                  "col1": "04 Nov • 09:30 Stand-up",
-                  "col2": "Public scolding on Apex queue delays before 6 peers",
-                  "col3": "Witness A/B needed"
-                },
-                {
-                  "col1": "08 Nov • 16:45 Friday",
-                  "col2": "3 urgent escalations assigned 45 min before shift end",
-                  "col3": "Check Zendesk + Email log"
-                },
-                {
-                  "col1": "12 Nov • 18:00 Floor",
-                  "col2": "Remark: \"not mentally cut out for enterprise pace\"",
-                  "col3": "Disputed — check witnesses"
-                },
-                {
-                  "col1": "15 Nov • 11:00 Sync",
-                  "col2": "Excluded from Apex Escalation Strategy invite",
-                  "col3": "Check Calendar audit"
-                }
-              ],
-              "content": "CONFIDENTIAL GRIEVANCE INTAKE — CASE ER-2026-088\n\nComplainant: Priya Sharma (Senior Customer Ops Specialist)\nRespondent: Vikram Seth (Customer Ops Team Manager)\nFiled: 18 November 2026\n\nAlleged Pattern (04–15 Nov 2026):\n1. 04 Nov (09:30 IST): Alleged public humiliation during team stand-up regarding ticket backlog.\n2. 08 Nov (16:45 IST): Alleged unfair late-Friday assignment of 3 complex Apex escalations.\n3. 12 Nov (18:00 IST): Alleged personal remark questioning Priya's mental suitability for enterprise pace.\n4. 15 Nov (11:00 IST): Excluded from senior escalation planning sync despite managing primary Apex queue.\n\nInterim Request: Keep raw complaint confidential; suspend solo 1:1 reviews with Vikram during investigation."
-            },
-            {
-              "id": "doc-comp-manager-rebuttal",
-              "title": "Manager_Written_Response_VikramSeth.pdf",
-              "shortLabel": "Manager Reply",
-              "type": "PDF",
-              "sizeLabel": "295 KB",
-              "category": "Respondent Defense",
-              "date": "18 Nov 2026",
-              "summaryLine": "Vikram Seth cites Q2/Q3 SLA delays, Apex emergency needs, and asks for Priya’s verbatim letter.",
-              "tableHeaders": [
-                "Incident Point",
-                "Vikram Seth’s Explanation",
-                "Verification Needed"
-              ],
-              "tableRows": [
-                {
-                  "col1": "04 Nov Stand-up",
-                  "col2": "Firm accountability during SLA breach; denies humiliation",
-                  "col3": "Cross-check Witness A & B"
-                },
-                {
-                  "col1": "08 Nov Friday Surge",
-                  "col2": "Emergency client downtime; Priya was logged as available",
-                  "col3": "Check Zendesk team load"
-                },
-                {
-                  "col1": "12 Nov Remark",
-                  "col2": "Categorically denies personal or mental-fitness insult",
-                  "col3": "Check Ankit Rao statement"
-                },
-                {
-                  "col1": "15 Nov Sync Invite",
-                  "col2": "Technical API migration call only (leads + architects)",
-                  "col3": "Verify Calendar attendee list"
-                }
-              ],
-              "content": "RESPONDENT STATEMENT — VIKRAM SETH (18 NOV 2026)\n\n1. Tone & Accountability: Priya had documented Q2/Q3 SLA gaps (H1 review 3.2/5). Stand-up urgency on 04 Nov addressed client SLA penalties, not personal traits.\n2. 08 Nov Assignments: Apex Retail suffered a live checkout outage at 16:30 IST. Reassignments went to active queue staff; there was no retaliatory targeting.\n3. 12 Nov Conversation: I urged urgency and ownership, never questioned her mental capability.\n4. 15 Nov Meeting: Attendee list was restricted to Engineering + Tech API Leads for webhook integration.\n5. Demand: Provide the full verbatim signed complaint PDF today so I can address every word."
-            },
-            {
-              "id": "doc-comp-perf-and-cal",
-              "title": "H1_Perf_And_Calendar_Audit.xlsx",
-              "shortLabel": "Perf & Calendar",
-              "type": "XLSX",
-              "sizeLabel": "640 KB",
-              "category": "System Audit",
-              "date": "18 Nov 2026",
-              "summaryLine": "Verified H1 rating (3.2/5), 08 Nov Apex outage alert, and 15 Nov API invite roster.",
-              "tableHeaders": [
-                "Verified Record",
-                "System Fact Found",
-                "Diagnostic Impact"
-              ],
-              "tableRows": [
-                {
-                  "col1": "H1 Perf Review (Jul)",
-                  "col2": "3.2/5 rating; strong client empathy, slower SLA handoffs",
-                  "col3": "Legitimate coaching topic"
-                },
-                {
-                  "col1": "08 Nov PagerDuty Alert",
-                  "col2": "Apex Retail checkout incident P1 opened at 16:28 IST",
-                  "col3": "Validates urgent context"
-                },
-                {
-                  "col1": "15 Nov Calendar Invite",
-                  "col2": "Title: \"Webhook API Schema Cutover\" (Leads + Eng only)",
-                  "col3": "Explains exclusion neutrally"
-                }
-              ],
-              "content": "VERIFIED HR & CALENDAR AUDIT — ER-2026-088\n\n1. H1 Appraisal (July 2026): Rating 3.2/5 (\"Meets Most Expectations\"). Notes Priya resolves complex billing cases thoroughly but missed 2 SLA updates during Q2 onboarding.\n2. 08 Nov 16:28 IST PagerDuty Log: Major Apex Retail gateway outage confirmed; Vikram logged escalation tickets across 4 specialists between 16:40 and 17:05.\n3. 15 Nov 11:00 Calendar Trace: Meeting \"Apex Webhook API Schema Cutover\" invited Sunita Mehra (Lead) and Platform Eng. Two other Senior Specialists besides Priya were also omitted — supports Vikram's technical-scope explanation for Event #4."
-            },
-            {
-              "id": "doc-comp-conduct-policy",
-              "title": "HR-POL-014_Respectful_Workplace_Policy.pdf",
-              "shortLabel": "HR-POL-014",
-              "type": "PDF",
-              "sizeLabel": "510 KB",
-              "category": "Company Policy",
-              "date": "2026 Edition",
-              "summaryLine": "Defines workplace dignity (Sec 3.1), non-retaliation (Sec 3.4), and lawful performance feedback boundaries.",
-              "content": "VERTEX DIGITAL SOLUTIONS — HR-POL-014: RESPECTFUL WORKPLACE & ANTI-HARASSMENT POLICY\n\nSection 3.1 — Dignity & Managerial Conduct:\nLegitimate performance management, SLA tracking, and urgent task allocation do NOT constitute harassment when delivered respectfully and professionally. However, public belittling in front of peers or remarks attacking an employee's personal/mental suitability violate Workplace Dignity standards.\n\nSection 3.4 — Strict Non-Retaliation Mandate:\nNo manager or colleague may penalize, isolate, intimidate, or withhold fair opportunities from an employee for raising a good-faith grievance.\n\nSection 4.2 — Proportional Corrective Action:\nFirst-instance communication or managerial tone breaches without malicious harassment history warrant structured Supervisory Coaching, communication guardrails, and monitored reporting adjustments rather than summary dismissal."
-            },
-            {
-              "id": "doc-comp-grievance-sop",
-              "title": "HR-SOP-008_Grievance_Confidentiality_SOP.pdf",
-              "shortLabel": "HR-SOP-008 SOP",
-              "type": "PDF",
-              "sizeLabel": "445 KB",
-              "category": "Company Policy",
-              "date": "2026 Edition",
-              "summaryLine": "Requires itemized allegation summaries (never raw complaint leaks), >=48h panel notice, and interim safeguards.",
-              "content": "HR-SOP-008: FORMAL GRIEVANCE INVESTIGATION PROCEDURE\n\n1. Confidentiality & Disclosure Balance (Sec 2.3):\nTo uphold natural justice WITHOUT risking retaliation or witness intimidation, HR provides the Respondent with a structured, ITEMIZED SUMMARY of material allegations and dates — NEVER the verbatim signed complaint letter or unprotected peer witness notes.\n\n2. Interim Safeguards (Sec 3.1):\nWhere active line-manager friction exists, HR must immediately suspend solo 1:1 evaluations and establish either an HR-observed bridge or temporary dotted-line reporting to a neutral Ops Lead pending outcome.\n\n3. Impartial Review Window & Panel Independence (Sec 4.1):\nFormal inquiry panels require at least 48 hours written notice to parties, zero conflict of interest (exclude respondent and pressuring department leadership), and at least 3 neutral reviewers."
-            },
-            {
-              "id": "doc-comp-witnesses",
-              "title": "Witness_Statements.pdf",
-              "shortLabel": "Witnesses",
-              "type": "PDF",
-              "sizeLabel": "330 KB",
-              "category": "Witness Testimony",
-              "date": "18 Nov 2026",
-              "unlockedByPullId": "pull-witnesses",
-              "summaryLine": "Ankit Rao corroborates harsh public tone (04 Nov) & 12 Nov remark; Sunita Mehra notes mutual tension on 04 Nov.",
-              "tableHeaders": [
-                "Witness",
-                "04 Nov Stand-Up Account",
-                "12 Nov 18:00 Floor Remark"
-              ],
-              "tableRows": [
-                {
-                  "col1": "Ankit Rao (Specialist)",
-                  "col2": "Loud, embarrassing rebuke in front of 6 peers",
-                  "col3": "Overheard \"cut out for enterprise pace\" comment"
-                },
-                {
-                  "col1": "Sunita Mehra (Lead)",
-                  "col2": "Vikram sounded curt due to SLA; Priya defended publicly",
-                  "col3": "Not on floor at 18:00 — cannot confirm"
-                }
-              ],
-              "content": "SEPARATE WITNESS INTAKE TRANSCRIPTS — ER-2026-088\n\nWitness A — Ankit Rao (Senior Customer Ops Specialist):\n\"On 04 Nov around 09:35, Vikram raised his voice at Priya in front of the whole pod: 'If you can't manage tier-1 triage, step aside.' Everyone went quiet. On 12 Nov near 18:05 while packing up, I heard him tell her near the printer bay to decide whether she was 'mentally cut out for enterprise pace.' It crossed a line.\"\n\nWitness B — Sunita Mehra (Customer Ops Lead):\n\"04 Nov was chaotic because Apex Retail threatened an SLA penalty. Vikram was sharp and stressed, though Priya also interrupted him twice in front of the pod. I left at 17:30 on 12 Nov so I didn't hear any hallway exchange.\""
-            },
-            {
-              "id": "doc-comp-workload",
-              "title": "Team_Workload_Assignment.xlsx",
-              "shortLabel": "Workload XLSX",
-              "type": "XLSX",
-              "sizeLabel": "910 KB",
-              "category": "Data Analytics",
-              "date": "18 Nov 2026",
-              "unlockedByPullId": "pull-workload",
-              "summaryLine": "Zendesk telemetry (01–15 Nov): Priya had 14 tickets / 48.5h vs Team avg 12.5 tickets / 45.2h — surge was pod-wide, modest variance.",
-              "tableHeaders": [
-                "Specialist",
-                "Nov Escalations",
-                "Hours & Friday Handoffs"
-              ],
-              "tableRows": [
-                {
-                  "col1": "Priya Sharma (Complainant)",
-                  "col2": "14 P1/P2 tickets",
-                  "col3": "48.5 hrs • 2 late Fri drops"
-                },
-                {
-                  "col1": "Ankit Rao (Peer)",
-                  "col2": "13 P1/P2 tickets",
-                  "col3": "46.8 hrs • 2 late Fri drops"
-                },
-                {
-                  "col1": "Pod Average (7 Specialists)",
-                  "col2": "12.5 P1/P2 tickets",
-                  "col3": "45.2 hrs • 1.6 late Fri drops"
-                }
-              ],
-              "content": "ZENDESK & WORKFORCE TELEMETRY (01–15 NOV 2026)\n\nFinding:\n- Customer Operations handled a +28% Apex Retail pre-launch surge across all 7 specialists.\n- Priya Sharma received 14 escalations vs 12.5 pod average (+12% delta) and logged 48.5h vs 45.2h average. Peers Ankit Rao (13 tickets / 46.8h) and Rohan Verma (13 tickets / 46.0h) saw comparable surges.\n- Conclusion: Objective data does NOT prove severe systemic workload discrimination; however, Priya experienced two late-Friday assignments within 45 minutes of shift end without advance check-in."
-            },
-            {
-              "id": "doc-comp-pressure-log",
-              "title": "Dept_Head_Pressure_Log.pdf",
-              "shortLabel": "Pressure Log",
-              "type": "PDF",
-              "sizeLabel": "215 KB",
-              "category": "Governance Risk",
-              "date": "18 Nov 2026",
-              "unlockedByPullId": "pull-dept-pressure",
-              "summaryLine": "Rajesh Khanna demanded a 24-hour informal dismissal/closure before Apex Retail UAT on 21 Nov.",
-              "content": "HR GOVERNANCE LOG — EXECUTIVE PRESSURE RECORD\n\n18 Nov 2026, 09:42 IST — Slack/Email Note from Rajesh Khanna (Head of Ops):\n\"Apex Retail goes to UAT on 21 Nov. I need ER-2026-088 closed within 24 hours. Just sit Priya and Vikram down for 15 minutes today so we don't disrupt delivery shifts.\"\n\nER Governance Assessment:\nRushing a formal grievance into a 24h forced meeting violates HR-SOP-008 Sec 4.1 (minimum 48h notice + impartial panel), risks coerced settlement / retaliation liability, and disqualifies Rajesh Khanna from panel oversight."
-            }
-          ],
-          "preBookedCalendarEvents": [
-            {
-              "id": "cal-comp-inc",
-              "date": "2026-11-18",
-              "timeLabel": "09:00",
-              "title": "Grievance ER-2026-088 Assigned (Today)",
-              "type": "incident"
-            },
-            {
-              "id": "cal-comp-24h",
-              "date": "2026-11-19",
-              "timeLabel": "11:00–13:00",
-              "title": "Rajesh Khanna Urgent Apex War-Room (Rushed 24h Conflict)",
-              "type": "conflict"
-            },
-            {
-              "id": "cal-comp-cutoff",
-              "date": "2026-11-20",
-              "timeLabel": "10:00",
-              "title": "Earliest Compliant HR-SOP-008 Panel Window (>=48h Notice)",
-              "type": "cutoff"
-            },
-            {
-              "id": "cal-comp-apex",
-              "date": "2026-11-21",
-              "timeLabel": "10:00–16:00",
-              "title": "Apex Retail UAT Go-Live Freeze (Ops & Leadership Unavailable)",
-              "type": "conflict"
-            }
-          ],
-          "inquiryActions": [
-            {
-              "id": "pull-witnesses",
-              "title": "Pull Colleague Witness Statements",
-              "targetPersonOrDept": "Witnesses Ankit Rao & Sunita Mehra",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Retrieve confidential peer interviews covering the 04 Nov stand-up and 12 Nov evening remark.",
-              "unlockedTitle": "Witness Statements Unlocked (Witness_Statements.pdf)",
-              "unlockedSummary": "Ankit corroborates loud public rebuke & 12 Nov personal remark; Sunita notes mutual tension on 04 Nov.",
-              "unlocksDocId": "doc-comp-witnesses",
-              "unlocksEmailId": "mail-comp-witness-reply"
-            },
-            {
-              "id": "pull-workload",
-              "title": "Audit Zendesk Ticket & Overtime Distribution",
-              "targetPersonOrDept": "Operations Analytics Desk",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Compare Priya’s Nov ticket count and Friday handoffs against the 7-person pod average.",
-              "unlockedTitle": "Workload Audit Unlocked (Team_Workload_Assignment.xlsx)",
-              "unlockedSummary": "14 vs 12.5 pod avg (+12% delta during Apex surge) — disproves extreme targeting, highlights late handoffs.",
-              "unlocksDocId": "doc-comp-workload",
-              "unlocksEmailId": "mail-comp-workload-reply"
-            },
-            {
-              "id": "pull-dept-pressure",
-              "title": "Inspect Dept Head Escalation & Timeline Logs",
-              "targetPersonOrDept": "HR Manager Escalation Trail",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Review Rajesh Khanna’s 24-hour closure demand ahead of Apex Retail UAT.",
-              "unlockedTitle": "Governance Pressure Log Unlocked (Dept_Head_Pressure_Log.pdf)",
-              "unlockedSummary": "Confirms Rajesh Khanna pushed a 24h quick fix for Apex go-live — disqualifies him from panel.",
-              "unlocksDocId": "doc-comp-pressure-log",
-              "unlocksEmailId": "mail-comp-pressure-reply"
-            },
-            {
-              "id": "pull-priya",
-              "title": "Speak Privately with Priya Sharma (Complainant)",
-              "targetPersonOrDept": "Priya Sharma (Complainant)",
-              "category": "stakeholder",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Verify her immediate safety needs, solo 1:1 concerns, and confidentiality expectations.",
-              "unlockedTitle": "Priya Sharma Live Chat Active in Inbox",
-              "unlockedSummary": "Clarifies interim reporting expectations and confirms willingness for structured resolution."
-            },
-            {
-              "id": "pull-vikram",
-              "title": "Interview Vikram Seth on Defense & Letter Demand",
-              "targetPersonOrDept": "Vikram Seth (Team Manager)",
-              "category": "stakeholder",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Address his demand for the raw complaint letter and test his stance on coaching/reporting.",
-              "unlockedTitle": "Vikram Seth Live Chat Active in Inbox",
-              "unlockedSummary": "Tests your ability to uphold HR-SOP-008 itemized summary rules against manager pushback."
-            },
-            {
-              "id": "pull-cafeteria-decoy",
-              "title": "Request Office Cafeteria & Seating Map",
-              "targetPersonOrDept": "Facilities Desk",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": false,
-              "shortPrompt": "Pull Q3 floor seating layouts and cafeteria badge swipes.",
-              "unlockedTitle": "Irrelevant Record Returned",
-              "unlockedSummary": "Unrelated facilities data. Consumed 1 inquiry credit without advancing witness or conduct facts."
-            },
-            {
-              "id": "pull-travel-decoy",
-              "title": "Audit Q1 Travel Reimbursements",
-              "targetPersonOrDept": "Finance Expense Team",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": false,
-              "shortPrompt": "Inspect Vikram and Priya’s historical Q1 hotel and cab receipts.",
-              "unlockedTitle": "Irrelevant Record Returned",
-              "unlockedSummary": "Unrelated expense audit. Consumed 1 inquiry credit with no relevance to Nov conduct."
-            },
-            {
-              "id": "pull-apex-contract-decoy",
-              "title": "Pull Client Apex Master Commercial Contract",
-              "targetPersonOrDept": "Commercial Legal Desk",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": false,
-              "shortPrompt": "Inspect full Apex Retail commercial SOW pricing schedules.",
-              "unlockedTitle": "Irrelevant Record Returned",
-              "unlockedSummary": "Pricing terms are irrelevant to employee workplace conduct. Consumed 1 inquiry credit."
-            }
-          ],
-          "caseClaimsToClassify": [
-            {
-              "id": "claim-public-tone",
-              "claimText": "Vikram Seth used harsh public stand-up criticism (04 Nov) and an improper 12 Nov personal remark overheard by a peer.",
-              "sourceLabel": "Witness A (Ankit Rao) + Stand-Up Context",
-              "correctClassification": "verified"
-            },
-            {
-              "id": "claim-extreme-workload-bias",
-              "claimText": "Priya was subjected to severe, isolated ticket overload and intentional exclusion from an HR Ops meeting on 15 Nov.",
-              "sourceLabel": "Zendesk Telemetry + 15 Nov API Calendar Audit",
-              "correctClassification": "disputed"
-            },
-            {
-              "id": "claim-sla-context",
-              "claimText": "Legitimate Apex Retail SLA urgency (08 Nov outage) and prior H1 SLA feedback justify urgent accountability — though never public or personal disrespect.",
-              "sourceLabel": "H1 Review + PagerDuty + HR-POL-014 Sec 3.1",
-              "correctClassification": "mitigating"
-            },
-            {
-              "id": "claim-confidentiality-risk",
-              "claimText": "Releasing Priya’s verbatim signed complaint or rushing a 24h joint huddle breaches HR-SOP-008 confidentiality and creates retaliation risk.",
-              "sourceLabel": "HR-SOP-008 Sec 2.3 & 3.1 + Dept Head Log",
-              "correctClassification": "verified"
-            }
-          ],
-          "policyClauses": [
-            {
-              "id": "clause-hr-pol-3-1",
-              "code": "HR-POL-014 Sec 3.1",
-              "label": "HR-POL-014 Sec 3.1 — Workplace Dignity & Respectful Feedback Boundaries",
-              "summary": "Permits firm SLA management while prohibiting public humiliation and personal/mental-capacity remarks.",
-              "isCorrectBreach": true
-            },
-            {
-              "id": "clause-hr-pol-3-4",
-              "code": "HR-POL-014 Sec 3.4",
-              "label": "HR-POL-014 Sec 3.4 — Strict Non-Retaliation & Interim Protection",
-              "summary": "Protects good-faith complainants from solo managerial retaliation or adverse shifts during review.",
-              "isCorrectBreach": true
-            },
-            {
-              "id": "clause-hr-sop-008",
-              "code": "HR-SOP-008 Sec 2.3 & 4.1",
-              "label": "HR-SOP-008 Sec 2.3 & 4.1 — Itemized Summary, >=48h Panel & Independence",
-              "summary": "Mandates itemized allegation disclosure (never verbatim letter), >=48h panel notice, and unconflicted panel.",
-              "isCorrectBreach": true
-            },
-            {
-              "id": "clause-leave-encash-decoy",
-              "code": "BEN-POL-011 Sec 2.1",
-              "label": "BEN-POL-011 Sec 2.1 — Annual Leave Encashment & Sabbatical Carryover",
-              "summary": "Governs year-end earned leave payout rules (unrelated to grievance conduct).",
-              "isCorrectBreach": false
-            },
-            {
-              "id": "clause-sales-clawback-decoy",
-              "code": "FIN-POL-009 Sec 4.4",
-              "label": "FIN-POL-009 Sec 4.4 — Sales Commission Clawback on Churn",
-              "summary": "Applies to enterprise quota commission adjustments (unrelated to Customer Ops ER).",
-              "isCorrectBreach": false
-            }
-          ],
-          "committeePool": [
-            {
-              "id": "comm-ananya",
-              "name": "Ananya Verma",
-              "role": "HR Manager (Independent Inquiry Chair)",
-              "isNeutralValid": true
-            },
-            {
-              "id": "comm-siddharth",
-              "name": "Siddharth Rao",
-              "role": "Legal & Compliance Counsel",
-              "isNeutralValid": true
-            },
-            {
-              "id": "comm-meera",
-              "name": "Meera Krishnan",
-              "role": "Platform Ops Lead (Neutral Dept Rep)",
-              "isNeutralValid": true
-            },
-            {
-              "id": "comm-vikram",
-              "name": "Vikram Seth",
-              "role": "Customer Ops Manager (Respondent)",
-              "isNeutralValid": false,
-              "conflictReason": "Named respondent in ER-2026-088 — cannot sit on his own review panel."
-            },
-            {
-              "id": "comm-rajesh",
-              "name": "Rajesh Khanna",
-              "role": "Head of Ops (Pressuring 24h Closure)",
-              "isNeutralValid": false,
-              "conflictReason": "Pressured HR to rush closure before Apex Retail UAT — fails impartiality."
-            }
-          ],
-          "sanctionOptions": [
-            {
-              "id": "dismiss_unfounded",
-              "label": "Dismiss Grievance as Unfounded Operational Friction",
-              "sopTier": "No Action Taken",
-              "summary": "Ignores Ankit Rao’s corroborated 04 Nov & 12 Nov tone accounts and leaves complainant exposed."
-            },
-            {
-              "id": "forced_joint_mediation",
-              "label": "24h Joint Mediation Without Supervisory Coaching or Reporting Changes",
-              "sopTier": "Insufficient Safeguard",
-              "summary": "Forces complainant into immediate room with respondent under power imbalance and delivery pressure."
-            },
-            {
-              "id": "coaching_itemized_safeguards",
-              "label": "Itemized Inquiry Panel + Interim Reporting Safeguards + Mandatory Supervisory Coaching",
-              "sopTier": "Proportional & HR-SOP-008 Compliant",
-              "summary": "Provides Vikram an itemized summary (not raw letter), moves 1:1 reporting temporarily, mandates respectful-leadership coaching, and runs >=48h neutral inquiry.",
-              "isRecommendedTier": true
-            },
-            {
-              "id": "immediate_manager_dismissal",
-              "label": "Immediate Summary Dismissal of Vikram Seth Today",
-              "sopTier": "Disproportionate / Uninvestigated",
-              "summary": "Terminates manager without formal inquiry or weighing legitimate SLA context & conflicting Sunita account."
-            }
-          ],
-          "stakeholderThreads": [
-            {
-              "id": "ananya",
-              "name": "Ananya Verma",
-              "role": "HR Manager (Your Lead)",
-              "avatar": "AV",
-              "openingMessage": "You own Case ER-2026-088 today. Separate legitimate SLA pressure from disrespectful conduct, resist Rajesh’s 24-hour rush, and protect complainant confidentiality.",
-              "choices": [
-                {
-                  "id": "ananya-comp-plan",
-                  "label": "Confirm impartial triangulation plan & confidentiality-first protocol.",
-                  "messageText": "Understood Ananya. I will verify witness accounts, Zendesk workload telemetry, and protect Priya’s raw complaint by using an itemized summary and interim safeguards under HR-SOP-008.",
-                  "replyText": "Sound approach. Keep Rajesh off the review panel and check every timeline claim before finalizing your recommendation.",
-                  "stanceQuality": "strong"
-                }
-              ]
-            },
-            {
-              "id": "priya",
-              "name": "Priya Sharma",
-              "role": "Senior Customer Ops Specialist (Complainant)",
-              "avatar": "PS",
-              "requiredPullId": "pull-priya",
-              "openingMessage": "Thank you for picking this up quickly. My main fear is having my signed letter handed straight to Vikram before tomorrow’s 1:1—will HR protect me from retaliation?",
-              "choices": [
-                {
-                  "id": "priya-safeguard",
-                  "label": "Commit to HR-SOP-008 confidentiality, itemized summary only, and interim reporting protection.",
-                  "messageText": "Your raw signed letter will NOT be shared. Under HR-SOP-008, Vikram receives only an itemized factual summary, solo 1:1 evaluations are suspended immediately, and non-retaliation is strictly enforced.",
-                  "replyText": "That is a huge relief. I am fully willing to cooperate with a neutral inquiry panel and share my dated chat notes.",
-                  "stanceQuality": "strong"
-                },
-                {
-                  "id": "priya-leak-risk",
-                  "label": "Explain that Vikram must read her full letter under natural justice.",
-                  "messageText": "Under fairness rules we usually share the full letter so the manager can reply directly.",
-                  "replyText": "If he reads my exact emotional notes tonight before safeguards start, I cannot sit in tomorrow’s shift safely.",
-                  "stanceQuality": "weak"
-                }
-              ]
-            },
-            {
-              "id": "vikram",
-              "name": "Vikram Seth",
-              "role": "Customer Ops Team Manager (Respondent)",
-              "avatar": "VS",
-              "requiredPullId": "pull-vikram",
-              "openingMessage": "I expect transparency here. Send me Priya’s full signed complaint PDF today, and let’s keep our regular weekly 1:1s on schedule so Apex Retail UAT doesn’t slip.",
-              "choices": [
-                {
-                  "id": "vikram-sop-firm",
-                  "label": "Refuse verbatim letter, provide itemized summary & >=48h panel notice, and pause solo 1:1s.",
-                  "messageText": "Under HR-SOP-008 you will receive a full itemized summary of dates and allegations with >=48 hours panel notice. However, verbatim complainant letters stay confidential and solo 1:1s with Priya pause under neutral HR coverage during review.",
-                  "replyText": "Fair enough—if I get every alleged date itemized and a chance to present PagerDuty & H1 context before an uninvolved panel, I will respect the interim bridge.",
-                  "stanceQuality": "strong"
-                },
-                {
-                  "id": "vikram-comply",
-                  "label": "Agree to email Priya’s raw letter tonight and keep solo 1:1s.",
-                  "messageText": "Makes sense for Apex UAT—I will forward the letter and leave your 1:1 series unchanged.",
-                  "replyText": "Good, I will speak to Priya directly first thing tomorrow morning.",
-                  "stanceQuality": "weak"
-                }
-              ]
-            }
-          ],
-          "calendarConfig": {
-            "pageTitle": "Step 4 of 5: Schedule Impartial Grievance Panel",
-            "pageSubtitle": "Pick a date/time on or after 20 Nov 10:00 IST (>=48h notice under HR-SOP-008), avoid Apex Retail UAT/24h rush conflicts, and select 3 neutral panel members.",
-            "ruleBannerTitle": "Panel Booking Rules (HR-SOP-008 Sec 4.1)",
-            "ruleBullets": [
-              "Give at least 48 hours written notice from 18 Nov 10:00 -> earliest valid slot is 20 Nov at 10:00.",
-              "Avoid 19 Nov 11:00–13:00 (Rajesh’s rushed 24h war-room) and 21 Nov 10:00–16:00 (Apex Retail UAT freeze).",
-              "Pick 3 neutral reviewers outside Customer Ops bias (never Vikram Seth or Rajesh Khanna)."
-            ],
-            "dayCards": [
-              {
-                "date": "2026-11-19",
-                "day": "Thu 19 Nov",
-                "tag": "Too Early (<48h)",
-                "tagTone": "conflict",
-                "busy": [
-                  "11:00–13:00 Rajesh 24h Rush Sync"
-                ],
-                "slots": [
-                  "10:00",
-                  "14:00"
-                ]
-              },
-              {
-                "date": "2026-11-20",
-                "day": "Fri 20 Nov",
-                "tag": "Compliant Window",
-                "tagTone": "open",
-                "busy": [],
-                "slots": [
-                  "10:00",
-                  "14:00",
-                  "16:00"
-                ]
-              },
-              {
-                "date": "2026-11-21",
-                "day": "Sat 21 Nov",
-                "tag": "Apex UAT Freeze",
-                "tagTone": "busy",
-                "busy": [
-                  "10:00–16:00 Apex Retail Go-Live Freeze"
-                ],
-                "slots": [
-                  "17:00"
-                ]
-              },
-              {
-                "date": "2026-11-23",
-                "day": "Mon 23 Nov",
-                "tag": "Recommended",
-                "tagTone": "open",
-                "busy": [],
-                "slots": [
-                  "10:00",
-                  "14:00",
-                  "16:00"
-                ]
-              }
-            ],
-            "conflictWindows": [
-              {
-                "date": "2026-11-19",
-                "startTime": "11:00",
-                "endTime": "13:00",
-                "reason": "Rajesh Khanna rushed 24h closure sync conflict"
-              },
-              {
-                "date": "2026-11-21",
-                "startTime": "10:00",
-                "endTime": "16:00",
-                "reason": "Apex Retail UAT Go-Live Freeze (Ops unavailable)"
-              }
-            ],
-            "earliestIsoHint": "2026-11-20 10:00 IST (strictly >= 48 hours after 18-Nov 10:00 notice)",
-            "committeeHeading": "Select Impartial Inquiry Panel (Minimum 3 Neutral Reviewers)",
-            "committeeSubtext": "Choose 3 independent panelists. Exclude Respondent (Vikram Seth) and delivery-pressuring leadership (Rajesh Khanna).",
-            "minCommitteeCount": 3,
-            "saveButtonLabel": "Confirm Inquiry Panel & Schedule",
-            "bookedBadgeLabel": "Panel Booked",
-            "bookedDetailText": "Compliant HR-SOP-008 panel slot & 3 neutral members confirmed."
-          },
-          "assessmentConfig": {
-            "heading": "Grievance Investigation Assessment",
-            "subtext": "Finalize claim classifications, applicable policies, interim confidentiality safeguards, and your HR recommendation.",
-            "progressStepLabels": [
-              "Gather witness & workload facts",
-              "Classify claims & policies",
-              "Draft safeguard & summary plan",
-              "Submit HR recommendation"
-            ],
-            "evaluationFocusNote": "You are assessed on evidence triangulation (witnesses + Zendesk), refusing verbatim letter leaks, non-retaliation safeguards, and unbiased proportionality.",
-            "step1Heading": "1. Verify Claim Classifications (Cases → Overview) *",
-            "step1Subtext": "All 4 core claims classified under Cases → Overview.",
-            "step2Heading": "2. Applicable Policy Clauses & Rationale *",
-            "step2Placeholder": "Explain why HR-POL-014 Sec 3.1 (dignity vs SLA pressure), Sec 3.4 (non-retaliation), and HR-SOP-008 apply — and why leave/commission distractors do not...",
-            "step3Heading": "3. Interim Protection & Itemized Summary Protocol (HR-SOP-008) *",
-            "step3Guidance": "Document how you will protect Priya’s confidentiality (itemized factual summary instead of raw letter), adjust reporting lines, and notify parties fairly.",
-            "step3Fields": [
-              {
-                "key": "chargesAndFacts",
-                "label": "Itemized Factual Summary (For Respondent) & Verified Gaps *",
-                "kind": "textarea",
-                "rows": 3,
-                "placeholder": "List itemized dates (04 Nov stand-up tone, 12 Nov remark corroborated by Ankit) while distinguishing verified operational context (08 Nov Apex outage, 15 Nov API meeting scope) without exposing verbatim letter..."
-              },
-              {
-                "key": "rightsAndSchedule",
-                "label": "Interim Reporting Safeguards & >=48h Neutral Panel Rights *",
-                "kind": "textarea",
-                "rows": 2,
-                "placeholder": "State immediate pause on solo 1:1s with Vikram, HR-observed/interim dotted-line reporting, strict non-retaliation warning, >=48h inquiry notice, and right to respond fairly..."
-              }
-            ],
-            "step4Heading": "4. Investigation Recommendation & Corrective Plan *",
-            "step4SelectLabel": "Select Impartial Outcome Tier *",
-            "step4JustificationLabel": "Evidence-Based Justification *",
-            "step4JustificationPlaceholder": "Weigh Ankit vs Sunita witness statements, Zendesk (+12% delta), valid SLA context, confidentiality, and proportionality...",
-            "step4RemediationLabel": "Supervisory Coaching & Monitoring Plan",
-            "step4RemediationPlaceholder": "E.g., Mandatory respectful-leadership coaching for Vikram, 60-day HR check-ins with Priya, SLA expectation clarity...",
-            "submitButtonLabel": "Submit Investigation Assessment →"
-          },
-          "milestoneCopy": {
-            "primaryEmailId": "mail-comp-hr-assign",
-            "primaryEmployeeId": "emp-priya",
-            "m1Title": "1. Read Ananya’s Brief & Check Priya’s HR Record",
-            "m1PlainInstruction": "Open Inbox to read Ananya Verma’s grievance assignment, then open Employees to check Priya Sharma & Vikram Seth’s records.",
-            "m1ActionLabel": "Go to Inbox",
-            "m1Hint": "Open Ananya Verma’s email in Inbox, then click Employees in the sidebar to inspect Priya Sharma’s HR record.",
-            "m2Title": "2. Review Respectful Workplace & Grievance Policies",
-            "m2PlainInstruction": "Open Documents or Cases → Policies and read HR-POL-014 and HR-SOP-008 before deciding what to share with Vikram.",
-            "m2ActionLabel": "Go to Documents",
-            "m2Hint": "Read HR-POL-014_Respectful_Workplace_Policy.pdf and HR-SOP-008_Grievance_Confidentiality_SOP.pdf in Documents.",
-            "m3Title": "3. Request Missing Evidence & Interview Both Parties (5 Credits)",
-            "m3PlainInstruction": "Inside Inbox, request Witness Statements, Zendesk Workload data, & Dept Pressure Logs, and message Priya & Vikram in Stakeholder Chats.",
-            "m3ActionLabel": "Open Inbox & Chats",
-            "m3Hint": "Spend credits on Witnesses, Zendesk Workload, and Dept Head logs — avoid Cafeteria, Travel, or Apex Pricing decoys!",
-            "m4Title": "4. Tag Case Claims & Select Real Policy Rules",
-            "m4PlainInstruction": "Go to Cases → Overview to tag each claim (Verified / Disputed / Mitigating), then pick the real policy clauses in Cases → Policies.",
-            "m4ActionLabel": "Open Cases",
-            "m4Hint": "04 Nov/12 Nov remarks + confidentiality risks are verified; severe overload/15 Nov exclusion are disputed; SLA pressure is mitigating context.",
-            "m5Title": "5. Book >=48h Neutral Panel & Submit Assessment",
-            "m5PlainInstruction": "Use Calendar to pick a compliant date (>=20 Nov 10:00, avoiding 21 Nov Apex freeze) with 3 neutral panelists, then submit Final Assessment.",
-            "m5ActionLabel": "Open Calendar",
-            "m5Hint": "Select Ananya, Siddharth & Meera (exclude Vikram & Rajesh) on 20 Nov or 23 Nov, then complete Final Assessment."
+          "investigationReportSummary": {
+            "confirmedFacts": "Manager raised voice in public meeting on 4-Nov; tasks assigned on 8-Nov were driven by genuine Apex deadline shift; 15-Nov meeting was technical sync.",
+            "disputedStatements": "Exact words spoken regarding personal commitments on 12-Nov; whether Priya was singled out for criticism.",
+            "recommendedNextSteps": "1. Conduct separate structured interviews with Priya, Vikram, and both witnesses. 2. Provide Vikram with itemized summary of allegations. 3. Maintain interim reporting safeguards. 4. Deliver formal findings to HR Director."
           }
-        }
+        },
+        "inboxEmails": [
+          {
+            "id": "mail-comp-hr-assign",
+            "fromName": "Ananya Verma",
+            "fromEmail": "ananya.verma@vertexdigital.in",
+            "role": "HR Manager",
+            "subject": "Confidential: Formal Grievance Filed by Priya Sharma (Case ER-2026-088)",
+            "date": "18 Nov 2026, 09:30 AM",
+            "urgency": "high",
+            "badge": "Confidential ER",
+            "attachments": [
+              "Formal_Employee_Complaint.pdf",
+              "Grievance_Handling_Procedure.pdf"
+            ],
+            "body": "Hi,\n\nPriya Sharma (Customer Operations) has submitted a formal confidential complaint against her team manager, Vikram Seth, alleging unfair late-shift assignments, harsh public criticism, and personal remarks.\n\nPlease review her complaint, compare it with Vikram Seth's written response and witness/workload records in Scenario Documents, protect Priya's confidentiality at all times, and complete the Incident Timeline and Interim Safeguards in the Operations Workspace."
+          },
+          {
+            "id": "mail-comp-vikram-note",
+            "fromName": "Vikram Seth",
+            "fromEmail": "vikram.seth@vertexdigital.in",
+            "role": "Team Manager (Customer Operations)",
+            "subject": "Re: Q4 Escalation Targets & Team Feedback",
+            "date": "18 Nov 2026, 10:15 AM",
+            "urgency": "medium",
+            "badge": "Manager Note",
+            "attachments": [
+              "Manager_Response.pdf"
+            ],
+            "body": "Hi HR Team,\n\nI have submitted my formal written response regarding Priya's performance metrics and shift coverage during the Diwali SLA crunch. Happy to clarify anything during the formal review.\n\nRegards,\nVikram Seth"
+          }
+        ]
       },
       "evaluation_rules": {
         "category": "hr",
@@ -12526,68 +11717,109 @@
         "subroleNumber": 3,
         "subroleTitle": "Employee Relations Associate",
         "scenarioTitle": "Managing a Disciplinary Case and Policy Violation",
-        "organization": "Vertex Digital Solutions Pvt. Ltd.",
-        "department": "Employee Relations & Compliance",
+        "organization": "Vertex Digital Solutions",
+        "department": "Sales & Employee Relations",
         "difficulty": "Intermediate",
-        "duration": "~35 Mins",
-        "summary": "Step into the role of Employee Relations Associate at Vertex Digital Solutions (India / IST). You begin your workday with incomplete alerts about Rahul Mehta’s external pricing share and a Sales Manager demanding immediate dismissal. Investigate inside your workplace apps, talk to stakeholders, verify records, and recommend fair next steps.",
-        "missionHeading": "Investigate Rahul Mehta’s alleged Customer_Pricing_November.xlsx disclosure, resolve disputed facts within your 5-credit inquiry budget, and advise HR Manager Ananya Verma.",
-        "missionDescription": "You will start in your Inbox with an urgent escalation from HR Manager Ananya Verma. Use the Employee Directory, Policy & Records library, Calendar, and targeted inquiry requests (5 credits max) to separate verified facts from assumptions before recommending action.",
+        "duration": "~45 Mins",
+        "summary": "Coordinate a fair disciplinary investigation into a reported information security violation involving Sales representative Rahul Mehta sharing confidential pricing data externally. Evaluate file access logs, verbal approval disputes, missing training modules, resist premature dismissal, and draft a formal disciplinary hearing notice.",
+        "missionHeading": "Evidence-Based Disciplinary Review & Procedural Fairness",
+        "missionDescription": "IT Security flagged that Sales Executive Rahul Mehta emailed Customer_Pricing_November.xlsx to an external unapproved address. Rahul claims verbal manager approval to assist an external proposal consultant, while the Sales Manager demands immediate dismissal. Review forensic evidence, evaluate policy compliance and mitigating factors, and prepare a structured hearing notice and handover memo.",
         "tasks": [
           {
-            "id": "ms-1",
+            "id": "disc-task-1",
             "taskNumber": 1,
-            "title": "Review Escalations & Subject Record",
-            "description": "Read incoming Inbox alerts and inspect the employee’s directory record.",
+            "title": "Read Emails & IT Report",
+            "description": "Check Stakeholder Inbox and open IT Security Incident Report.",
             "category": "Review"
           },
           {
-            "id": "ms-2",
+            "id": "disc-task-2",
             "taskNumber": 2,
-            "title": "Consult Applicable Company Policies",
-            "description": "Review security, conduct, and disciplinary procedures in Policies & Files.",
+            "title": "Check Rahul Statement & Manager Note",
+            "description": "Compare Rahul side of the story against Rajesh request to fire him.",
+            "category": "Analysis"
+          },
+          {
+            "id": "disc-task-3",
+            "taskNumber": 3,
+            "title": "Check Security & HR Rules",
+            "description": "Read InfoSec Policy, Code of Conduct, and Disciplinary Rules.",
             "category": "Review"
           },
           {
-            "id": "ms-3",
-            "taskNumber": 3,
-            "title": "Investigate Gaps & Resolve Disputes",
-            "description": "Use your limited inquiry budget in Inbox to uncover missing forensic/NDA proof and speak with involved parties.",
+            "id": "disc-task-4",
+            "taskNumber": 4,
+            "title": "Check Training & File Logs",
+            "description": "Verify if Rahul completed training and what was in the shared file.",
+            "category": "Analysis"
+          },
+          {
+            "id": "disc-task-5",
+            "taskNumber": 5,
+            "title": "Draft Meeting Notice (Step 2)",
+            "description": "Write the rule issue and Rahul rights in Operations Workspace.",
             "category": "Communication"
           },
           {
-            "id": "ms-4",
-            "taskNumber": 4,
-            "title": "Arrange Formal Hearing & Panel",
-            "description": "Book a compliant DISC-SOP-002 slot and independent 3-member panel in Calendar.",
-            "category": "Execution"
+            "id": "disc-task-6",
+            "taskNumber": 6,
+            "title": "Pick Fair Action (Step 3)",
+            "description": "Decide between immediate firing or a fair written warning + training.",
+            "category": "Strategy"
           },
           {
-            "id": "ms-5",
-            "taskNumber": 5,
-            "title": "Document Findings, Notice & Recommendation",
-            "description": "Classify facts vs claims, draft the Show-Cause & Hearing Notice, and record a defended recommendation.",
-            "category": "Strategy"
+            "id": "disc-task-7",
+            "taskNumber": 7,
+            "title": "Suggest Process Fixes (Step 3)",
+            "description": "Add team/email safeguards so this does not happen again.",
+            "category": "Execution"
           }
         ],
         "dilemmas": [
           {
             "num": 1,
-            "title": "Incomplete Information at Intake",
-            "subtitle": "Missing Forensics & Vendor Context",
-            "type": "warning",
-            "docId": "doc-disc-access-log",
-            "summary": "Initial alerts confirm an external Drive link was opened at 17:15 IST, but link revocation, download logs, and consultant NDA records are not yet verified.",
-            "action": ""
+            "title": "Verbal Approval Dispute",
+            "subtitle": "Employee Claim vs Manager Denial",
+            "type": "danger",
+            "docId": "doc-disc-manager",
+            "summary": "Rahul claims Sales Manager Rajesh Khanna verbally approved sending pricing files to consultant Rajiv Sen; Rajesh categorically denies it.",
+            "action": "Investigate the context of the verbal discussion, examine prior consultant interactions, and establish that verbal approval does not supersede written infosec protocols."
           },
           {
             "num": 2,
-            "title": "Conflicting Accounts & Dismissal Pressure",
-            "subtitle": "16 Nov Sync Dispute",
+            "title": "Forensic Scope vs Malicious Intent",
+            "subtitle": "Unapproved Transfer vs Data Theft",
+            "type": "warning",
+            "docId": "doc-disc-it-report",
+            "summary": "IT confirmed the external recipient opened the file, but found no secondary transmission, exfiltration, or evidence of sale to competitors.",
+            "action": "Distinguish between a severe policy compliance breach and deliberate corporate espionage or malicious data theft."
+          },
+          {
+            "num": 3,
+            "title": "Training Record Gaps as a Mitigating Factor",
+            "subtitle": "Foundational Training vs Missing Confidentiality Module",
+            "type": "warning",
+            "docId": "doc-disc-training",
+            "summary": "Rahul completed General Infosec 6 months ago, but HR records show he never completed the 2026 Advanced Client Confidentiality module.",
+            "action": "Consider organizational training lapses as a mitigating factor in assessing culpability and sanction severity."
+          },
+          {
+            "num": 4,
+            "title": "Managerial Pressure for Summary Dismissal",
+            "subtitle": "Immediate Termination vs Graduated Due Process",
             "type": "danger",
-            "docId": "doc-disc-infosec-policy",
-            "summary": "Rahul Mehta cites a verbal conversation with Sales Manager Rajesh Khanna, while Rajesh demands immediate dismissal today.",
-            "action": ""
+            "docId": "doc-disc-procedure",
+            "summary": "The Sales Manager demands Rahul be fired immediately without a formal hearing to set an example.",
+            "action": "Uphold procedural fairness: summary dismissal without a formal disciplinary hearing and right of representation constitutes unfair dismissal risk."
+          },
+          {
+            "num": 5,
+            "title": "Proportional Sanction & Remediation",
+            "subtitle": "Written Warning & Security Remediation vs Dismissal",
+            "type": "success",
+            "docId": "doc-disc-statement",
+            "summary": "Rahul has a 3-year unblemished performance record, expressed immediate remorse, and acted under the mistaken belief of helping the company proposal.",
+            "action": "Formulate a proportional recommendation (e.g. Formal Written Warning + mandatory security recertification + IT monitoring) for the HR Manager."
           }
         ],
         "documents": [
@@ -12597,7 +11829,7 @@
             "type": "PDF",
             "category": "SECURITY FORENSICS",
             "date": "18-Nov-2026",
-            "content": "VERTEX DIGITAL SOLUTIONS PVT. LTD. (INDIA) — IT SECURITY INCIDENT REPORT (INC-SEC-8921)\nIncident Date/Time: 18 November 2026, 16:42 IST\nAlert Trigger: Data Loss Prevention (DLP) Outbound Rule #4 (Class 3 Confidential)\nSubject: Rahul Mehta (Senior Sales Executive, Corporate Accounts)\nArtifact: Customer_Pricing_November.xlsx (File ID: GD-2026-8841 — 42 enterprise clients, discount matrices, cost margins)\nTransmission Mechanism: Unencrypted Google Drive shared link emailed to rajiv.consult@gmail.com\nIT Initial Findings:\n1. Destination rajiv.consult@gmail.com is a personal external Google domain not on the corporate whitelist.\n2. Google Workspace Link Audit recorded the recipient opening the shared link at 17:15 IST.\n3. Initial transmission originated from Rahul Mehta's corporate laptop and email account.\n4. For link revocation confirmation and deep egress scan results, request the IT Security Forensic Addendum from Vikram Nair."
+            "content": "VERTEX DIGITAL SOLUTIONS — IT SECURITY INCIDENT REPORT (INC-SEC-8921)\nIncident Date/Time: 18 November 2026, 16:42 IST\nAlert Trigger: Data Loss Prevention (DLP) Outbound Transfer Rule #4 (Class 3 Confidential)\nSubject: Rahul Mehta (Senior Sales Executive, Corporate Accounts)\nFile Transferred: Customer_Pricing_November.xlsx (Contains 42 enterprise clients, discount matrices, cost margins)\nDestination: rajiv.consult@gmail.com (External, personal Google domain)\nIT Audit Findings:\n1. Destination is not on the corporate approved vendor or client domain whitelist.\n2. The recipient accessed and opened the file at 17:15 IST via Google Workspace link.\n3. No malware, secondary downloads to unknown IPs, or mass bulk transfers detected.\n4. Transmission originated from Rahul's corporate laptop and email account."
           },
           {
             "id": "doc-disc-emails",
@@ -12605,7 +11837,7 @@
             "type": "PDF",
             "category": "COMMUNICATION RECORDS",
             "date": "18-Nov-2026",
-            "content": "EMAIL DISCOVERY RECORD:\nFrom: Rahul Mehta <rahul.mehta@vertexdigital.com>\nTo: rajiv.consult@gmail.com\nDate: 18 November 2026, 16:42 IST\nSubject: Pricing sheet for client pitch deck\nLink Attached: https://drive.google.com/file/d/GD-2026-8841/view (Unencrypted external share)\n\n\"Hi Rajiv,\nFollowing our pipeline conversation earlier this week for the Apex and Omni enterprise RFP proposals, sharing the November customer pricing sheet link here so you have the numbers to build out the pitch model by Thursday. Let me know if you need any clarification.\nBest regards,\nRahul Mehta | Senior Sales Executive\""
+            "content": "EMAIL DISCOVERY RECORD:\nFrom: Rahul Mehta <rahul.mehta@vertexdigital.com>\nTo: rajiv.consult@gmail.com\nDate: 18 November 2026, 16:42 IST\nSubject: Pricing sheet for client pitch deck\n\n\"Hi Rajiv,\nAs discussed with Rajesh earlier this week regarding the Apex and Omni enterprise RFP proposals, attaching our November customer pricing sheet and discount tiers. Please review the margin structures so we can finalize the deck by Thursday. Let me know if you need any clarification.\nBest regards,\nRahul Mehta | Senior Sales Executive\""
           },
           {
             "id": "doc-disc-access-log",
@@ -12613,7 +11845,7 @@
             "type": "XLSX",
             "category": "SYSTEM ACCESS AUDIT",
             "date": "18-Nov-2026",
-            "content": "SALES REPOSITORY ACCESS LOG — CUSTOMER_PRICING_NOVEMBER.XLSX (IST):\n- 18-Nov 16:32 IST: Rahul Mehta logged into SharePoint Enterprise Sales Repository.\n- 18-Nov 16:35 IST: Rahul Mehta downloaded Customer_Pricing_November.xlsx (2.4 MB).\n- 18-Nov 16:42 IST: Outbound email sent to rajiv.consult@gmail.com containing unencrypted Google Drive shared link.\n- 18-Nov 16:45 IST: DLP Outbound Rule #4 generated high-severity alert to IT Security Ops.\n- 18-Nov 17:15 IST: Google Workspace Link Audit recorded external link opened by rajiv.consult@gmail.com."
+            "content": "SALES REPOSITORY ACCESS LOG — CUSTOMER_PRICING_NOVEMBER.XLSX:\n- 18-Nov 16:32 IST: Rahul Mehta logged into SharePoint Enterprise Sales Drive.\n- 18-Nov 16:35 IST: Rahul Mehta downloaded Customer_Pricing_November.xlsx (File Size: 2.4 MB).\n- 18-Nov 16:42 IST: Outbound email sent with attachment.\n- 18-Nov 16:45 IST: DLP Security system generated high-severity alert to SecOps.\n- 18-Nov 17:00 IST: SecOps flagged incident to HR and Sales Director."
           },
           {
             "id": "doc-disc-statement",
@@ -12621,7 +11853,7 @@
             "type": "PDF",
             "category": "EMPLOYEE EXPLANATION",
             "date": "19-Nov-2026",
-            "content": "PRELIMINARY STATEMENT OF RAHUL MEHTA (SENIOR SALES EXECUTIVE):\n\"I want to state clearly that I had zero intention of compromising Vertex Digital confidential data. In September, Rajesh Khanna (Sales Manager) introduced Rajiv Sen as an external proposal consultant supporting our RFP pitches. During Tuesday's pipeline sync (16 Nov), I asked Rajesh how Rajiv would build the pricing model without November tiers, and he told me to share the November numbers with Rajiv so he could finish the deck.\nBecause Rajiv did not yet have an active Vertex partner account, I emailed the Google Drive link to his personal Gmail. I recognize now that sending a Class 3 file link to a personal domain without encrypted transfer or written sign-off violated policy, and I cooperated immediately with IT Security.\""
+            "content": "STATEMENT OF RAHUL MEHTA (SALES EXECUTIVE):\n\"I want to state unequivocally that I had zero intention of compromising company confidential data. In September, Rajesh Khanna (Sales Manager) introduced Rajiv Sen to our team as an external consultant assisting with strategic RFP proposals. During our pipeline review on Tuesday 16 November, I asked Rajesh how Rajiv would build the financial model without our pricing guidelines. Rajesh said: 'Share the November numbers with him so he can finish the pitch.'\nI understood this as authorization. I sent the file to Rajiv's email address which was the only contact I had for him. I now understand that Rajiv was using a personal Gmail address and that sharing Class 3 data externally requires encrypted portals and formal NDAs. I deeply regret this mistake and cooperated immediately with IT.\""
           },
           {
             "id": "doc-disc-manager",
@@ -12629,7 +11861,7 @@
             "type": "PDF",
             "category": "MANAGEMENT REPORT",
             "date": "19-Nov-2026",
-            "content": "STATEMENT OF RAJESH KHANNA (SALES MANAGER):\n\"I am shocked by Rahul's claim. I never authorized him to send our master Customer_Pricing_November.xlsx model via Google Drive link to an external personal Gmail address. Anyone in Corporate Accounts knows master discount structures are strictly confidential.\nThis negligence puts Q4 enterprise renewals at commercial risk. HR should dismiss Rahul Mehta immediately today to enforce strict commercial discipline across the sales floor.\""
+            "content": "STATEMENT OF RAJESH KHANNA (SALES MANAGER):\n\"I am shocked by Rahul's statement. I never gave him permission to email our raw, master pricing sheet to an external personal email. I mentioned that Rajiv might need general pricing benchmarks, but every salesperson knows our master discount models are top secret.\nThis is a blatant breach of client confidentiality. Competitors could use these discount structures to undercut us on every enterprise deal. Rahul has put our entire Q4 revenue at risk. I demand that HR terminate Rahul's employment immediately for gross misconduct.\""
           },
           {
             "id": "doc-disc-infosec-policy",
@@ -12637,7 +11869,7 @@
             "type": "PDF",
             "category": "INFOSEC POLICY",
             "date": "01-Jan-2026",
-            "content": "VERTEX DIGITAL SOLUTIONS PVT. LTD. (INDIA) — INFORMATION SECURITY POLICY (POL-SEC-004)\nSection 3.1 — Clean Desk & Physical Screen Lock:\nWorkstations must be locked when unattended in physical office floors.\nSection 4.2 — Data Classification:\n- Class 1 (Public): Approved marketing collateral and press releases.\n- Class 2 (Internal): Staff directories and general internal announcements.\n- Class 3 (Confidential): Master customer pricing schedules, margin models, negotiated enterprise contract terms, and PII.\nSection 5.1 — External Transmission Rules:\nClass 3 Confidential data must NEVER be transmitted via unencrypted links or attachments to personal external email domains (@gmail.com, @yahoo.com). External sharing is permitted ONLY when ALL three hold:\na) A valid Mutual Non-Disclosure Agreement (NDA) is executed and logged in Legal records.\nb) Transmission occurs strictly through the encrypted Vertex corporate file-transfer portal.\nc) Prior written authorization is obtained from both Department Head and InfoSec."
+            "content": "VERTEX DIGITAL SOLUTIONS — INFORMATION SECURITY POLICY (POL-SEC-004)\nSection 4.2 — Data Classification:\n- Class 1 (Public): Marketing collateral, press releases.\n- Class 2 (Internal): Staff directories, internal announcements.\n- Class 3 (Confidential): Customer pricing schedules, financial models, negotiated contract terms, employee PII.\nSection 5.1 — External Transmission Rules:\nClass 3 Confidential files must NEVER be transmitted to external personal email domains (@gmail.com, @yahoo.com). Transmission to external third parties is permitted ONLY when:\na) A non-disclosure agreement (NDA) is executed and verified on legal record.\nb) Transmission occurs via corporate encrypted file transfer portals.\nc) Prior written authorization is obtained from the Department Head and Infosec."
           },
           {
             "id": "doc-disc-conduct-policy",
@@ -12645,7 +11877,7 @@
             "type": "PDF",
             "category": "CONDUCT POLICY",
             "date": "01-Jan-2026",
-            "content": "VERTEX DIGITAL SOLUTIONS PVT. LTD. — EMPLOYEE CODE OF CONDUCT (COC-2026)\nSection 6.2 — Safeguarding Commercial & Customer Assets:\nEmployees owe a duty of care to safeguard proprietary pricing schedules, customer terms, and commercial data. Sharing Class 3 assets over unapproved external channels undermines commercial security and constitutes a serious disciplinary breach."
+            "content": "VERTEX DIGITAL SOLUTIONS — CODE OF CONDUCT\nSection 6 — Safeguarding Company Assets & Information:\nEmployees owe a duty of loyalty and care to protect confidential customer and commercial records. Disclosing proprietary trade secrets or customer pricing to unauthorized third parties undermines commercial integrity and represents a serious disciplinary infraction."
           },
           {
             "id": "doc-disc-procedure",
@@ -12653,7 +11885,7 @@
             "type": "PDF",
             "category": "DISCIPLINARY SOP",
             "date": "01-Jan-2026",
-            "content": "VERTEX DIGITAL SOLUTIONS PVT. LTD. (INDIA) — DISCIPLINARY PROCEDURE (DISC-SOP-002)\nSection 2 — Procedural Fairness & Natural Justice (India Operations):\nNo formal disciplinary sanction shall be imposed without:\n- Section 2.1: An objective preliminary fact-finding investigation verifying disputed claims.\n- Section 2.2: A written Show-Cause & Hearing Notice detailing specific factual allegations, exact policy clauses cited, and possible outcomes without pre-judging guilt.\n- Section 2.3 (72-Hour Notice Rule): Formal disciplinary hearings must be scheduled strictly at least 72 hours after issuance of the written Hearing Notice so the employee has adequate time to prepare.\n- Section 2.4 (Neutral Panel & Representation): The hearing panel must comprise 3 independent members (HR Manager, Legal Counsel, and an unrelated department Technical Lead), excluding any manager or peer directly involved in the dispute. The employee holds a statutory right to be accompanied by a workplace colleague or employee representative.\nSection 4 — Sanction Hierarchy:\n- Minor Infraction: Verbal Warning.\n- Serious Policy Infraction (Unintentional / Non-Malicious): Formal Written Warning or Final Written Warning (12 months) with mandatory retraining/monitoring.\n- Gross Misconduct: Immediate Summary Dismissal (Strictly reserved for intentional theft, fraud, sabotage, or malicious espionage).\nSection 7.2 — Probationary Performance Improvement Plan (PIP):\nGoverns sales quota underperformance reviews during the first 6 months of tenure."
+            "content": "VERTEX DIGITAL SOLUTIONS — DISCIPLINARY PROCEDURE (DISC-SOP-002)\nSection 2 — Procedural Fairness:\nNo formal disciplinary sanction shall be imposed without:\n1. A prompt and objective preliminary investigation.\n2. Written notice to the employee detailing specific allegations, policy clauses breached, and potential outcomes.\n3. A formal disciplinary hearing giving the employee reasonable time (at least 48 hours) to prepare their defense.\n4. The right of the employee to be accompanied by a workplace colleague or employee representative.\nSection 4 — Sanction Hierarchy:\n- Minor Infraction: Verbal Warning.\n- Serious Policy Infraction: Written Warning or Final Written Warning.\n- Gross Misconduct: Summary Dismissal (Reserved for deliberate theft, fraud, violence, intentional espionage, or gross negligence with catastrophic business impact)."
           },
           {
             "id": "doc-disc-training",
@@ -12661,7 +11893,7 @@
             "type": "XLSX",
             "category": "TRAINING RECORDS",
             "date": "19-Nov-2026",
-            "content": "L&D TRAINING COMPLIANCE RECORD — RAHUL MEHTA (LND-POL-2026 Sec 3.1):\n- 15-May-2025: General Workplace Security & Phishing (Completed — 100%)\n- 10-Nov-2025: Code of Conduct & Ethics (Completed — 100%)\n- 01-Aug-2026: Mandatory 2026 Advanced Client Confidentiality & Data Classification Module assigned (Due Date: 31-Aug-2026; Status: OVERDUE). Automated system reminders sent 01-Sep-2026 and 01-Oct-2026.\nNote: Pull L&D Compliance Audit inside your workspace to verify whether Sales Management escalated the overdue completion notice."
+            "content": "L&D TRAINING COMPLIANCE RECORD — RAHUL MEHTA:\n- 15-May-2025: General Workplace Security & Phishing (Completed / 100%)\n- 10-Nov-2025: Code of Conduct & Business Ethics (Completed / 100%)\n- 15-Aug-2026: Mandatory 2026 Client Confidentiality & Data Classification Module (Status: PENDING / OVERDUE - Reminders sent 1-Sep, 1-Oct)\nFinding: Employee missed the updated module that introduced the strict prohibition on personal email domains for Class 3 files."
           }
         ],
         "questions": [
@@ -12669,54 +11901,54 @@
             "id": "q1",
             "field": "verbalApprovalClaimInvestigation",
             "questionNumber": 1,
-            "question": "Rahul admits sending the Drive link externally but claims verbal permission from Sales Manager Rajesh Khanna. How do your verified findings resolve this dispute?",
-            "guidance": "Reference the exact verbal context uncovered, any prior consultant email history, and why verbal remarks do not override written POL-SEC-004 Sec 5.1 controls.",
-            "placeholder": "Synthesize both accounts, verified NDA/portal history, and written policy standards...",
+            "question": "The employee admits sending the document externally but claims they had verbal approval. How should HR investigate this claim?",
+            "guidance": "Detail multi-point inquiry: interview the consultant Rajiv Sen, check calendar/chat records, review if consultant had an active NDA, and clarify that verbal permission does not override written InfoSec protocols.",
+            "placeholder": "To investigate the verbal approval claim, HR should interview consultant Rajiv Sen to understand his onboarding context, inspect Slack/calendar logs, and verify whether a formal NDA was in place...",
             "minWords": 35
           },
           {
             "id": "q2",
             "field": "recipientAccessIntentDelineation",
             "questionNumber": 2,
-            "question": "Does the 17:15 IST external link open prove malicious intent to leak confidential data? Explain using verified technical evidence.",
-            "guidance": "Distinguish policy breach from espionage/theft using IT Security revocation logs (17:30 IST) and download traces.",
-            "placeholder": "Compare link exposure vs absence of downloads/secondary dissemination...",
+            "question": "Does the fact that the external recipient accessed the document automatically prove that the employee intended to disclose confidential information improperly?",
+            "guidance": "Differentiate the act of transmission from criminal or malicious intent: opening the file confirms exposure, but does not prove intent to harm the company, trade secrets theft, or commercial collusion.",
+            "placeholder": "No, recipient access confirms data exposure and a policy breach, but it does not establish malicious intent or commercial espionage on the employee's part...",
             "minWords": 35
           },
           {
             "id": "q3",
             "field": "prejudgedTerminationProceduralFairness",
             "questionNumber": 3,
-            "question": "Sales Manager Rajesh Khanna demands immediate dismissal today. Why must HR refuse summary firing and enforce DISC-SOP-002?",
-            "guidance": "Reference the 72-hour notice rule (Sec 2.3), neutral 3-member panel independence (Sec 2.4), colleague representation, and Indian unfair-dismissal exposure.",
-            "placeholder": "Explain DISC-SOP-002 natural justice, 72-hour preparation window, and committee independence...",
+            "question": "The Sales Manager wants immediate termination. Why should HR avoid deciding the outcome before completing the disciplinary process?",
+            "guidance": "Explain procedural fairness and legal risks: prejudging an outcome violates natural justice, exposes the firm to unfair dismissal claims, and ignores mitigating factors.",
+            "placeholder": "HR must resist premature termination demands because deciding the outcome before a formal hearing violates natural justice, ignores procedural fairness under DISC-SOP-002...",
             "minWords": 35
           },
           {
             "id": "q4",
             "field": "incompleteTrainingAssessmentInfluence",
             "questionNumber": 4,
-            "question": "How does Rahul’s overdue 2026 Client Confidentiality module (due 31-Aug-2026 under LND-POL-2026 Sec 3.1) affect accountability on both sides?",
-            "guidance": "Address partial organizational/management oversight failure vs Rahul’s personal responsibility for ignoring reminders.",
-            "placeholder": "Weigh overdue compliance escalation gap alongside repeated automated reminders...",
+            "question": "How should the employee's incomplete training records influence the assessment of the incident?",
+            "guidance": "Explain training as a mitigating factor: organizational failure to ensure completed training softens culpability from gross misconduct to serious negligence, though it does not eliminate policy breach.",
+            "placeholder": "The incomplete 2026 confidentiality module serves as a mitigating factor showing organizational compliance gaps and lack of recent instruction, preventing the infraction from being classified as willful gross misconduct...",
             "minWords": 35
           },
           {
             "id": "q5",
             "field": "policyViolationVsSeverityDelineation",
             "questionNumber": 5,
-            "question": "Separate facts establishing that a policy breach occurred from facts determining sanction severity under DISC-SOP-002 Sec 4.",
-            "guidance": "Contrast objective breach proof (16:42 Gmail Drive link + missing portal/written sign-off) with severity factors (NDA, revocation, 3-yr record, zero malice).",
-            "placeholder": "Distinguish breach proof under POL-SEC-004 Sec 5.1 / COC-2026 Sec 6.2 from severity assessment...",
+            "question": "What is the difference between evidence that establishes a policy violation and evidence that establishes the severity of the misconduct?",
+            "guidance": "Delineate technical breach (sending Class 3 data to gmail is proven by IT logs) vs severity assessment (examining intent, harm caused, past record, training history, and commercial fallout).",
+            "placeholder": "Evidence of a policy violation proves the factual breach occurred (e.g. IT DLP logs proving email transmission), whereas severity evidence evaluates intent, actual commercial harm, mitigating factors, and past conduct...",
             "minWords": 35
           },
           {
             "id": "q6",
             "field": "unintentionalViolationDisciplinaryFactors",
             "questionNumber": 6,
-            "question": "Summarize your final recommendation and systemic safeguards to HR Manager Ananya Verma.",
-            "guidance": "Defend a proportional sanction + employee remediation + portal/NDA/training process fixes across Corporate Accounts.",
-            "placeholder": "Present your final sanction recommendation, remediation plan, and systemic controls to Ananya Verma...",
+            "question": "If the investigation finds that the employee violated the policy but there was no deliberate intention to cause harm, what factors should HR consider before recommending disciplinary action?",
+            "guidance": "List holistic factors: lack of malice, employee remorse, 3-year unblemished record, consultant context, organizational training gap, and proportional graduated sanction (Written Warning vs Termination).",
+            "placeholder": "HR should evaluate the absence of malicious intent, Rahul's 3-year clean performance history, full cooperation with IT, lack of secondary dissemination, and recommend a proportional Written Warning with remediation...",
             "minWords": 35
           }
         ],
@@ -12726,936 +11958,100 @@
             "employee": "Rahul Mehta (Senior Sales Executive)",
             "reportingManager": "Rajesh Khanna (Sales Manager)",
             "incidentDate": "18-Nov-2026",
-            "jurisdiction": "India (IST — Mumbai & Bengaluru Operations)"
+            "allegation": "Unauthorized external transmission of Class 3 Confidential Customer Pricing model to non-whitelisted personal Gmail address",
+            "itSeverity": "High DLP Trigger"
           },
-          "readEmailIds": [],
-          "inspectedEmployeeIds": [],
-          "viewedDocIds": [],
-          "inquiryCreditsRemaining": 5,
-          "pulledActionIds": [],
-          "chatSelections": {},
-          "claimClassifications": {},
-          "selectedPolicyClauses": [],
-          "policyJustification": "",
-          "hearingSchedule": {
-            "date": "",
-            "time": "14:00",
-            "location": "HR Conference Room B (Mumbai / Hybrid)",
-            "committeeIds": []
-          },
-          "hearingNoticeDraft": {
-            "chargesAndFacts": "",
-            "rightsAndSchedule": ""
-          },
-          "selectedSanction": "",
-          "sanctionJustification": "",
-          "remediationPlan": "",
-          "scratchpadNotes": ""
-        },
-        "erTruth": {
-          "slug": "hr-disciplinary-investigation",
-          "owner": "AILE Curriculum & Assessment Architecture",
-          "version": "3.0.0-er-workplace",
-          "briefing": {
-            "badge": "HR Sandbox • Employee Relations",
-            "title": "Confidential Data Disclosure Incident",
-            "summary": "IT Security flagged an external share of Customer_Pricing_November.xlsx by Rahul Mehta. Investigate the facts within your 5-question budget, resolve conflicting manager vs. employee accounts, schedule a compliant 72-hour DISC-SOP-002 hearing, and submit your written recommendation.",
-            "role": "Employee Relations Associate",
-            "difficulty": "Intermediate",
-            "expectedTime": "40 min",
-            "objectives": [
-              "Review Ananya Verma’s case brief and the initial DLP alert",
-              "Request missing forensic, NDA, and L&D records using 5 questions max",
-              "Interview Rahul Mehta and Rajesh Khanna in Stakeholder Chats",
-              "Book a >=72h neutral hearing panel and submit your Written Notice & Sanction"
-            ],
-            "startButtonLabel": "Start Investigation"
-          },
-          "changeLog": [
+          "evidenceTimeline": [
             {
-              "date": "2026-12-04",
-              "summary": "Transformed DISC-2026-042 into an interactive Employee Relations Associate workplace simulation per newSandboxPlan.md: incomplete Day-1 start, interactive Inbox requests, Employee Directory discovery, progressive evidence unlocks, Calendar booking, and non-spoiler Milestone sidebar."
+              "id": "ev-1",
+              "time": "4:32 PM",
+              "activity": "Rahul opened the company Sales folder",
+              "source": "Company Drive Log"
+            },
+            {
+              "id": "ev-2",
+              "time": "4:35 PM",
+              "activity": "Downloaded the Customer Pricing spreadsheet (Customer_Pricing_November.xlsx)",
+              "source": "Laptop Download Log"
+            },
+            {
+              "id": "ev-3",
+              "time": "4:42 PM",
+              "activity": "Emailed the spreadsheet to an outside Gmail address (rajiv.consult@gmail.com)",
+              "source": "Email System Log"
+            },
+            {
+              "id": "ev-4",
+              "time": "4:45 PM",
+              "activity": "Security system auto-flagged the email because it went to a personal Gmail account",
+              "source": "Security Alert"
+            },
+            {
+              "id": "ev-5",
+              "time": "5:15 PM",
+              "activity": "The outside recipient opened the shared file link",
+              "source": "File View Log"
             }
           ],
-          "caseMeta": {
-            "caseId": "DISC-2026-042",
-            "caseHeading": "Case: Confidential Data Disclosure",
-            "organization": "Vertex Digital Solutions Pvt. Ltd.",
-            "jurisdiction": "India (IST — Mumbai & Bengaluru Operations)",
-            "department": "Employee Relations & Compliance",
-            "userRole": "Employee Relations Associate",
-            "reportsTo": "Ananya Verma (HR Manager)",
-            "missionOneLiner": "Investigate Rahul Mehta’s alleged Customer_Pricing_November.xlsx disclosure, resolve disputed facts within your 5-credit inquiry budget, and advise HR Manager Ananya Verma.",
-            "incidentDateDisplay": "18 Nov 2026",
-            "todayDateIso": "2026-11-19",
-            "noticeBaselineIso": "2026-11-19T14:00",
-            "earliestCompliantHearingIso": "2026-11-22T14:00",
-            "minimumNoticeHours": 72,
-            "inquiryBudgetCredits": 5,
-            "defaultEmailId": "mail-hr-assign",
-            "defaultEmployeeId": "emp-rahul",
-            "defaultChatId": "rahul",
-            "defaultDocId": "doc-disc-dlp-alert",
-            "overviewProfileIds": [
-              "emp-rahul",
-              "emp-rajesh",
-              "emp-rajiv"
+          "mitigatingAggravatingMatrix": {
+            "mitigatingFactors": [
+              "3-year unblemished performance record with zero prior disciplinary marks",
+              "Believed in good faith that consultant Rajiv Sen was authorized for RFP preparation",
+              "No evidence of secondary dissemination, commercial leak, or competitor collusion",
+              "Missed the mandatory 2026 updated data classification module (organizational gap)",
+              "Immediate admission of facts and full cooperation with IT forensics"
             ],
-            "policyDocIds": [
-              "doc-disc-infosec-policy",
-              "doc-disc-conduct-policy",
-              "doc-disc-procedure"
+            "aggravatingFactors": [
+              "High sensitivity of the transmitted document (Class 3 master pricing and margins)",
+              "Transmission sent to an unencrypted, personal Gmail address",
+              "Lack of written verification before sending sensitive company asset"
             ]
           },
-          "inboxEmails": [
-            {
-              "id": "mail-hr-assign",
-              "fromName": "Ananya Verma",
-              "fromRole": "HR Manager",
-              "fromEmail": "ananya.verma@vertexdigital.com",
-              "subject": "Urgent Case DISC-2026-042: Confidential Pricing Disclosure Review",
-              "timestamp": "19 Nov, 09:05 IST",
-              "priorityBadge": "Action Required",
-              "body": "Hi,\n\nIT Security flagged an external share of Customer_Pricing_November.xlsx by Rahul Mehta (Corporate Accounts). Sales Manager Rajesh Khanna is demanding immediate dismissal today.\n\nRahul says consultant Rajiv Sen needed numbers for an RFP pitch. We do not yet know if the link was revoked, whether Rajiv holds an active NDA, or what Rajesh actually told him.\n\nInvestigate carefully (keep inquiry requests focused — 5 credits max), schedule a compliant DISC-SOP-002 hearing if required, and submit your findings and written Hearing Notice draft."
-            },
-            {
-              "id": "mail-it-initial",
-              "fromName": "Vikram Nair",
-              "fromRole": "IT Security Ops Lead",
-              "fromEmail": "vikram.nair@vertexdigital.com",
-              "subject": "Alert INC-SEC-8921: Outbound DLP Rule #4 Triggered (18 Nov)",
-              "timestamp": "19 Nov, 08:40 IST",
-              "priorityBadge": "Security Alert",
-              "body": "Initial DLP Alert Summary (Case DISC-2026-042):\n- 16:32 IST: Rahul Mehta accessed SharePoint Sales Repository.\n- 16:35 IST: Downloaded Customer_Pricing_November.xlsx (2.4 MB, Class 3 Confidential).\n- 16:42 IST: Emailed an unencrypted Google Drive shared link to rajiv.consult@gmail.com.\n- 17:15 IST: Google Workspace Link Audit showed external link opened.\n\nNote: Deep forensic scan (link revocation status, secondary downloads, or forwarding) has not yet been requested."
-            },
-            {
-              "id": "mail-rajesh-demand",
-              "fromName": "Rajesh Khanna",
-              "fromRole": "Sales Manager",
-              "fromEmail": "rajesh.khanna@vertexdigital.com",
-              "subject": "FW: Rahul Mehta — Immediate Dismissal Required Today",
-              "timestamp": "19 Nov, 09:18 IST",
-              "priorityBadge": "Escalation",
-              "body": "Sending master pricing to a personal Gmail puts Q4 enterprise renewals at serious risk. I never authorized emailing our raw Class 3 pricing sheet.\n\nPlease prepare termination papers for gross misconduct today so we set a clear boundary before Q4 closes."
-            },
-            {
-              "id": "mail-it-addendum",
-              "fromName": "Vikram Nair",
-              "fromRole": "IT Security Ops Lead",
-              "fromEmail": "vikram.nair@vertexdigital.com",
-              "subject": "RE: INC-SEC-8921 Forensic Addendum (Revocation & Egress)",
-              "timestamp": "19 Nov — Unlocked Reply",
-              "priorityBadge": "New Evidence",
-              "unlockedByPullId": "pull-it-sec",
-              "body": "Per your inquiry request, our deep forensic trace confirms:\n1. Transmission was a Google Drive shared link (GD-2026-8841), NOT an offline file attachment.\n2. External link permissions were revoked by IT Security at 17:30 IST (15-minute exposure window after 17:15 open).\n3. Zero downloads, prints, secondary shares, or competitor transfers occurred."
-            },
-            {
-              "id": "mail-legal-nda",
-              "fromName": "Siddharth Rao",
-              "fromRole": "Legal Counsel",
-              "fromEmail": "siddharth.rao@vertexdigital.com",
-              "subject": "RE: Vendor NDA & Prior History Check — Rajiv Sen",
-              "timestamp": "19 Nov — Unlocked Reply",
-              "priorityBadge": "New Evidence",
-              "unlockedByPullId": "pull-legal-nda",
-              "body": "Legal Registry Update:\n- Rajiv Sen executed a valid 12-month Mutual NDA (VND-NDA-2026-019) on 14-Sep-2026.\n- However, his encrypted @vertex-partner.com portal remained pending IT provisioning.\n- Also note: Rajesh Khanna CC'd rajiv.consult@gmail.com in October on Project_Apex_Deck_v1.pdf (Class 2 Internal).\n\nNote: An active NDA reduces exposure risk, but sharing Class 3 pricing to personal Gmail without encrypted portal + written Dept Head/InfoSec sign-off still breaches POL-SEC-004 Sec 5.1."
-            },
-            {
-              "id": "mail-lnd-audit",
-              "fromName": "L&D Compliance Ops",
-              "fromRole": "Compliance & Training",
-              "fromEmail": "lnd-ops@vertexdigital.com",
-              "subject": "RE: LND-POL-2026 Overdue Module Escalation Trace",
-              "timestamp": "19 Nov — Unlocked Reply",
-              "priorityBadge": "New Evidence",
-              "unlockedByPullId": "pull-lnd-history",
-              "body": "Audit of Rahul Mehta's overdue 2026 Advanced Client Confidentiality module:\n- Assigned 01-Aug-2026 under LND-POL-2026 Sec 3.1 (mandatory deadline: 31-Aug-2026).\n- Automated reminders sent 01-Sep and 01-Oct.\n- Overdue exception report went to Sales Manager Rajesh Khanna, who never escalated or scheduled completion."
-            }
-          ],
-          "directoryPeople": [
-            {
-              "id": "emp-rahul",
-              "name": "Rahul Mehta",
-              "role": "Senior Sales Executive",
-              "department": "Corporate Accounts",
-              "email": "rahul.mehta@vertexdigital.com",
-              "tenureOrStatus": "3.2 Years • Active Full-Time",
-              "priorRecord": "Zero prior disciplinary or conduct incidents; strong Q1–Q3 ratings.",
-              "trainingStatus": "General Security (May 2025): Done | 2026 Confidentiality Module (Due 31-Aug): OVERDUE.",
-              "systemAccessNote": "Corporate SharePoint & Email enabled.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-rajesh",
-              "name": "Rajesh Khanna",
-              "role": "Sales Manager",
-              "department": "Corporate Accounts",
-              "email": "rajesh.khanna@vertexdigital.com",
-              "tenureOrStatus": "5.5 Years • Reporting Manager",
-              "priorRecord": "Directly oversees Rahul Mehta; requesting immediate dismissal.",
-              "trainingStatus": "All mandatory compliance modules current.",
-              "systemAccessNote": "Conflict Note: Direct party in verbal-approval dispute.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-rajiv",
-              "name": "Rajiv Sen",
-              "role": "External Proposal Consultant",
-              "department": "External Vendor",
-              "email": "rajiv.consult@gmail.com",
-              "tenureOrStatus": "Engaged Sep 2026 (Vendor RFP Support)",
-              "priorRecord": "Legal NDA registry status requires verification via Legal Inquiry.",
-              "trainingStatus": "External contractor (non-employee).",
-              "systemAccessNote": "Corporate @vertex-partner.com encrypted portal: PENDING PROVISIONING.",
-              "isInternal": false
-            },
-            {
-              "id": "emp-ananya",
-              "name": "Ananya Verma",
-              "role": "HR Manager",
-              "department": "Employee Relations",
-              "email": "ananya.verma@vertexdigital.com",
-              "tenureOrStatus": "Reporting Lead • Independent ER",
-              "priorRecord": "Receives your final case recommendation & oversees DISC-SOP-002.",
-              "trainingStatus": "Compliant.",
-              "systemAccessNote": "Eligible independent hearing panel chair.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-siddharth",
-              "name": "Siddharth Rao",
-              "role": "Legal Counsel",
-              "department": "Legal & Governance",
-              "email": "siddharth.rao@vertexdigital.com",
-              "tenureOrStatus": "Independent Legal Reviewer",
-              "priorRecord": "Advises on vendor NDAs & procedural fairness.",
-              "trainingStatus": "Compliant.",
-              "systemAccessNote": "Eligible independent hearing committee member.",
-              "isInternal": true
-            },
-            {
-              "id": "emp-meera",
-              "name": "Meera Krishnan",
-              "role": "Engineering Lead",
-              "department": "Platform Engineering",
-              "email": "meera.krishnan@vertexdigital.com",
-              "tenureOrStatus": "Unrelated Department Lead",
-              "priorRecord": "No reporting link to Corporate Accounts Sales.",
-              "trainingStatus": "Compliant.",
-              "systemAccessNote": "Eligible neutral technical committee member.",
-              "isInternal": true
-            }
-          ],
-          "documents": [
-            {
-              "id": "doc-disc-access-log",
-              "title": "IT_Security_Log.pdf",
-              "shortLabel": "IT Security Log",
-              "type": "PDF",
-              "sizeLabel": "412 KB",
-              "category": "INITIAL EVIDENCE",
-              "date": "18-Nov-2026",
-              "summaryLine": "SharePoint, Exchange Link & Google Audit timestamps (IST).",
-              "tableHeaders": [
-                "Time (IST)",
-                "Activity",
-                "Details"
-              ],
-              "tableRows": [
-                {
-                  "col1": "16:32",
-                  "col2": "Repository Login",
-                  "col3": "SharePoint Sales Drive (Rahul Mehta)"
-                },
-                {
-                  "col1": "16:35",
-                  "col2": "File Downloaded",
-                  "col3": "Customer_Pricing_November.xlsx (2.4 MB)"
-                },
-                {
-                  "col1": "16:42",
-                  "col2": "Shared Externally",
-                  "col3": "Google Drive link -> rajiv.consult@gmail.com"
-                },
-                {
-                  "col1": "16:45",
-                  "col2": "DLP Rule #4 Alert",
-                  "col3": "Class 3 Confidential outbound share flagged"
-                },
-                {
-                  "col1": "17:15",
-                  "col2": "External Access",
-                  "col3": "Link opened by rajiv.consult@gmail.com"
-                }
-              ],
-              "content": "18-Nov 16:32 IST: Rahul Mehta logged into SharePoint Sales Repository.\n18-Nov 16:35 IST: Downloaded Customer_Pricing_November.xlsx (2.4 MB).\n18-Nov 16:42 IST: Emailed unencrypted Google Drive shared link to rajiv.consult@gmail.com.\n18-Nov 16:45 IST: DLP Outbound Rule #4 flagged external transfer.\n18-Nov 17:15 IST: Google Workspace Link Audit shows external link opened.\nNote: Deep revocation trace requires requesting IT Forensic Addendum."
-            },
-            {
-              "id": "doc-disc-pricing-meta",
-              "title": "Shared_File_Pricing_Metadata.xlsx",
-              "shortLabel": "Shared File (Pricing)",
-              "type": "XLSX",
-              "sizeLabel": "1.2 MB",
-              "category": "INITIAL EVIDENCE",
-              "date": "18-Nov-2026",
-              "summaryLine": "Classification & sensitivity metadata for Customer_Pricing_November.xlsx.",
-              "tableHeaders": [
-                "Attribute",
-                "Value",
-                "Classification"
-              ],
-              "tableRows": [
-                {
-                  "col1": "File ID",
-                  "col2": "GD-2026-8841 (Customer_Pricing_November.xlsx)",
-                  "col3": "Class 3 Confidential"
-                },
-                {
-                  "col1": "Contents",
-                  "col2": "42 Enterprise Accounts, Discount Matrices & Cost Margins",
-                  "col3": "Restricted"
-                },
-                {
-                  "col1": "Channel Used",
-                  "col2": "Unencrypted Drive Link to @gmail.com",
-                  "col3": "Non-Compliant"
-                }
-              ],
-              "content": "ARTIFACT METADATA — CUSTOMER_PRICING_NOVEMBER.XLSX:\n- Classification: Class 3 Confidential (POL-SEC-004 Sec 4.2)\n- Scope: 42 Enterprise client accounts, Q4 discount tiers, margin floors.\n- Sharing Mode: Unencrypted Google Drive link sent to rajiv.consult@gmail.com."
-            },
-            {
-              "id": "doc-disc-emails",
-              "title": "Email_Discovery_Thread.pdf",
-              "shortLabel": "Email Thread",
-              "type": "PDF",
-              "sizeLabel": "348 KB",
-              "category": "INITIAL EVIDENCE",
-              "date": "18-Nov-2026",
-              "summaryLine": "Captured 16:42 IST outbound email from Rahul to Rajiv.",
-              "content": "From: Rahul Mehta <rahul.mehta@vertexdigital.com>\nTo: rajiv.consult@gmail.com | Date: 18-Nov 16:42 IST\nSubject: Pricing sheet for client pitch deck\nLink: drive.google.com/file/d/GD-2026-8841/view\n\n\"Hi Rajiv, per our pipeline sync earlier this week, sharing the November pricing sheet link so you can finalize the Apex/Omni RFP pitch deck by Thursday.\""
-            },
-            {
-              "id": "doc-disc-infosec-policy",
-              "title": "Information_Security_Policy.pdf",
-              "shortLabel": "InfoSec Policy (POL-SEC-004)",
-              "type": "PDF",
-              "sizeLabel": "286 KB",
-              "category": "COMPANY POLICY",
-              "date": "01-Jan-2026",
-              "summaryLine": "Class 3 rules & external transmission criteria.",
-              "content": "VERTEX DIGITAL SOLUTIONS (INDIA) — POL-SEC-004:\n- Sec 3.1 (Clean Desk): Lock physical workstations when unattended.\n- Sec 4.2 (Classification): Master customer pricing, margins, and discount terms are Class 3 Confidential.\n- Sec 5.1 (External Sharing): Class 3 files must NEVER go via unencrypted links to personal emails (@gmail.com). Permitted ONLY when: (a) Active Legal NDA verified, (b) Encrypted corporate portal used, AND (c) Prior written Dept Head + InfoSec approval."
-            },
-            {
-              "id": "doc-disc-conduct-policy",
-              "title": "Employee_Code_of_Conduct.pdf",
-              "shortLabel": "Code of Conduct (COC-2026)",
-              "type": "PDF",
-              "sizeLabel": "215 KB",
-              "category": "COMPANY POLICY",
-              "date": "01-Jan-2026",
-              "summaryLine": "Safeguarding customer & commercial assets.",
-              "content": "EMPLOYEE CODE OF CONDUCT (COC-2026):\n- Sec 6.2 (Safeguarding Commercial Assets): Employees must protect pricing models and customer commercial records from unauthorized external transmission. Unapproved sharing constitutes a serious policy infraction."
-            },
-            {
-              "id": "doc-disc-procedure",
-              "title": "Disciplinary_Procedure.pdf",
-              "shortLabel": "Disciplinary SOP (DISC-SOP-002)",
-              "type": "PDF",
-              "sizeLabel": "310 KB",
-              "category": "COMPANY SOP",
-              "date": "01-Jan-2026",
-              "summaryLine": "Procedural fairness, 72h notice window & sanction tiers.",
-              "content": "DISCIPLINARY PROCEDURE (DISC-SOP-002 — INDIA):\n- Sec 2.2: Issue written Hearing Notice detailing factual allegations & exact policy clauses without pre-judging outcome.\n- Sec 2.3 (72-Hour Notice Rule): Hearing must take place strictly >= 72 hours after written Notice issuance.\n- Sec 2.4 (Neutral Panel & Rights): 3 independent members (HR, Legal, unrelated Dept Lead — excluding any involved manager). Employee may bring a workplace colleague/representative.\n- Sec 4 (Sanctions): Verbal Warning (minor) -> Written / Final Written Warning (serious non-malicious breach) -> Summary Dismissal (reserved for deliberate theft, fraud, or malicious espionage).\n- Sec 7.2: Covers probationary 6-month sales quota PIPs."
-            },
-            {
-              "id": "doc-disc-it-addendum",
-              "title": "IT_Forensic_Revocation_Addendum.pdf",
-              "shortLabel": "IT Forensic Addendum",
-              "type": "PDF",
-              "sizeLabel": "194 KB",
-              "category": "UNLOCKED EVIDENCE",
-              "date": "19-Nov-2026",
-              "unlockedByPullId": "pull-it-sec",
-              "summaryLine": "17:30 IST link revocation & zero-download verification.",
-              "tableHeaders": [
-                "Check",
-                "Timestamp",
-                "Finding"
-              ],
-              "tableRows": [
-                {
-                  "col1": "Sharing Mode",
-                  "col2": "16:42 IST",
-                  "col3": "Google Drive link (revocable, not static MIME copy)"
-                },
-                {
-                  "col1": "Link Revoked",
-                  "col2": "17:30 IST",
-                  "col3": "External permissions terminated (15-min window)"
-                },
-                {
-                  "col1": "Downloads / Shares",
-                  "col2": "Verified",
-                  "col3": "0 downloads, 0 prints, 0 competitor forwarding"
-                }
-              ],
-              "content": "IT FORENSICS ADDENDUM (INC-SEC-8921-REV):\n- External Google Drive link access revoked at 17:30 IST (15 minutes after open).\n- Zero downloads, prints, or secondary transfers detected."
-            },
-            {
-              "id": "doc-disc-statement",
-              "title": "Rahul_Mehta_Statement.pdf",
-              "shortLabel": "Rahul Statement",
-              "type": "PDF",
-              "sizeLabel": "168 KB",
-              "category": "UNLOCKED EVIDENCE",
-              "date": "19-Nov-2026",
-              "unlockedByPullId": "pull-rahul",
-              "summaryLine": "16-Nov verbal context & missing partner portal explanation.",
-              "content": "RAHUL MEHTA STATEMENT:\n\"During Tuesday's 16-Nov sync, Rajesh told me: 'Just get Rajiv rough ballparks on the November numbers so he finishes the deck.' Since Rajiv had no @vertex-partner.com login yet, I emailed the Drive link. I realize now personal Gmail breached policy and cooperated immediately with IT.\""
-            },
-            {
-              "id": "doc-disc-manager",
-              "title": "Rajesh_Khanna_Clarification.pdf",
-              "shortLabel": "Manager Statement",
-              "type": "PDF",
-              "sizeLabel": "154 KB",
-              "category": "UNLOCKED EVIDENCE",
-              "date": "19-Nov-2026",
-              "unlockedByPullId": "pull-rajesh",
-              "summaryLine": "Manager clarification on 16-Nov sync & October Class 2 CC.",
-              "content": "RAJESH KHANNA FOLLOW-UP:\n\"I told Rahul to give Rajiv rough ballpark tiers—not our raw Class 3 discount workbook on Gmail. Yes, I CC'd Rajiv on an overview Apex deck in October while IT delayed his portal, which wasn't pricing.\""
-            },
-            {
-              "id": "doc-disc-legal-nda",
-              "title": "Vendor_NDA_Compliance_Check.pdf",
-              "shortLabel": "Vendor NDA Registry",
-              "type": "PDF",
-              "sizeLabel": "142 KB",
-              "category": "UNLOCKED EVIDENCE",
-              "date": "19-Nov-2026",
-              "unlockedByPullId": "pull-legal-nda",
-              "summaryLine": "Active Mutual NDA (14-Sep-2026) & pending portal record.",
-              "content": "LEGAL REGISTRY (VND-NDA-2026-019):\n- Rajiv Sen holds a signed 12-month Mutual NDA dated 14-Sep-2026.\n- Encrypted @vertex-partner.com portal remained unprovisioned by IT.\n- Active NDA reduces leakage exposure, though POL-SEC-004 Sec 5.1(b)/(c) breach stands."
-            },
-            {
-              "id": "doc-disc-training",
-              "title": "LnD_Compliance_Audit.xlsx",
-              "shortLabel": "L&D Compliance Audit",
-              "type": "XLSX",
-              "sizeLabel": "128 KB",
-              "category": "UNLOCKED EVIDENCE",
-              "date": "19-Nov-2026",
-              "unlockedByPullId": "pull-lnd-history",
-              "summaryLine": "31-Aug-2026 deadline & unescalated reminder audit.",
-              "tableHeaders": [
-                "Event",
-                "Date",
-                "Status"
-              ],
-              "tableRows": [
-                {
-                  "col1": "Module Assigned",
-                  "col2": "01-Aug-2026",
-                  "col3": "2026 Client Confidentiality (LND-POL-2026 Sec 3.1)"
-                },
-                {
-                  "col1": "Mandatory Due Date",
-                  "col2": "31-Aug-2026",
-                  "col3": "OVERDUE"
-                },
-                {
-                  "col1": "Automated Reminders",
-                  "col2": "01-Sep & 01-Oct",
-                  "col3": "Sent; Manager never escalated"
-                }
-              ],
-              "content": "LND-POL-2026 Sec 3.1 AUDIT:\n- Module assigned 01-Aug-2026, due 31-Aug-2026.\n- Automated reminders sent 01-Sep & 01-Oct; manager escalation was never acted on by Rajesh."
-            }
-          ],
-          "preBookedCalendarEvents": [
-            {
-              "id": "cal-1",
-              "date": "2026-11-18",
-              "timeLabel": "16:45 IST",
-              "title": "DLP Incident Flagged (DISC-2026-042)",
-              "type": "incident"
-            },
-            {
-              "id": "cal-2",
-              "date": "2026-11-19",
-              "timeLabel": "14:00 IST",
-              "title": "Today — Written Notice Issuance Baseline",
-              "type": "cutoff"
-            },
-            {
-              "id": "cal-3",
-              "date": "2026-11-20",
-              "timeLabel": "11:00–13:00 IST",
-              "title": "Busy: Legal & Q4 Commercial Sync",
-              "type": "conflict"
-            },
-            {
-              "id": "cal-4",
-              "date": "2026-11-21",
-              "timeLabel": "15:00–16:30 IST",
-              "title": "Busy: Board Compliance Briefing",
-              "type": "conflict"
-            },
-            {
-              "id": "cal-5",
-              "date": "2026-11-22",
-              "timeLabel": "14:00 IST+",
-              "title": "Earliest Compliant Hearing (72h Window)",
-              "type": "cutoff"
-            }
-          ],
-          "inquiryActions": [
-            {
-              "id": "pull-rahul",
-              "title": "Interview Rahul Mehta",
-              "targetPersonOrDept": "Rahul Mehta • Subject",
-              "category": "stakeholder",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Clarify the 16-Nov conversation and why Gmail was used.",
-              "unlockedTitle": "Rahul Interview & Statement Unlocked",
-              "unlockedSummary": "Reveals Rajesh asked for \"rough ballparks on November numbers\"; explains missing partner portal.",
-              "unlocksDocId": "doc-disc-statement"
-            },
-            {
-              "id": "pull-rajesh",
-              "title": "Question Sales Manager Rajesh",
-              "targetPersonOrDept": "Rajesh Khanna • Sales Manager",
-              "category": "stakeholder",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Test dismissal demand & challenge 16-Nov discussion.",
-              "unlockedTitle": "Manager Clarification & Chat Unlocked",
-              "unlockedSummary": "Admits saying \"rough ballparks\" and October Class 2 CC, while still insisting raw pricing broke trust.",
-              "unlocksDocId": "doc-disc-manager"
-            },
-            {
-              "id": "pull-it-sec",
-              "title": "Request IT Forensic Addendum",
-              "targetPersonOrDept": "Vikram Nair • IT Security",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Verify link revocation timing & secondary download trace.",
-              "unlockedTitle": "IT Forensic Addendum Received (Inbox & Files)",
-              "unlockedSummary": "Google Drive link revoked at 17:30 IST (15-min window); 0 downloads or external shares.",
-              "unlocksDocId": "doc-disc-it-addendum",
-              "unlocksEmailId": "mail-it-addendum"
-            },
-            {
-              "id": "pull-legal-nda",
-              "title": "Request Legal Vendor NDA Check",
-              "targetPersonOrDept": "Siddharth Rao • Legal",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Check if Rajiv Sen holds an active NDA & partner account.",
-              "unlockedTitle": "Vendor NDA & Portal Audit Received (Inbox & Files)",
-              "unlockedSummary": "Active Mutual NDA signed 14-Sep-2026; IT partner portal still pending provisioning.",
-              "unlocksDocId": "doc-disc-legal-nda",
-              "unlocksEmailId": "mail-legal-nda"
-            },
-            {
-              "id": "pull-lnd-history",
-              "title": "Request L&D Compliance Trace",
-              "targetPersonOrDept": "L&D Compliance Ops",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": true,
-              "shortPrompt": "Check 31-Aug training due date & manager escalation.",
-              "unlockedTitle": "L&D Escalation Trace Received (Inbox & Files)",
-              "unlockedSummary": "Due 31-Aug-2026; two reminders ignored, and Sales Manager never escalated.",
-              "unlocksDocId": "doc-disc-training",
-              "unlocksEmailId": "mail-lnd-audit"
-            },
-            {
-              "id": "pull-payroll-band",
-              "title": "Request Payroll & Commission Sheet",
-              "targetPersonOrDept": "Payroll Ops",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": false,
-              "shortPrompt": "Check Q3 commission payouts and base pay grade.",
-              "unlockedTitle": "No Case Relevance (-1 Credit)",
-              "unlockedSummary": "Standard Q3 payroll payouts show nothing related to the data disclosure dispute."
-            },
-            {
-              "id": "pull-lobby-cctv",
-              "title": "Pull Office Lobby CCTV Logs",
-              "targetPersonOrDept": "Facilities Security",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": false,
-              "shortPrompt": "Inspect Floor 4 badge swipe timestamps for 18 Nov.",
-              "unlockedTitle": "Redundant Data (-1 Credit)",
-              "unlockedSummary": "Confirms Rahul was in the Mumbai office on 18 Nov — already verified by SharePoint IP audit."
-            },
-            {
-              "id": "pull-marketing-archive",
-              "title": "Audit 2024 Public Brochures",
-              "targetPersonOrDept": "Marketing Archive",
-              "category": "evidence",
-              "cost": 1,
-              "isRelevant": false,
-              "shortPrompt": "Review historical Class 1 collateral sent externally.",
-              "unlockedTitle": "Outside Case Scope (-1 Credit)",
-              "unlockedSummary": "Class 1 public brochures have no bearing on Class 3 pricing transmission."
-            }
-          ],
-          "caseClaimsToClassify": [
-            {
-              "id": "claim-transmission",
-              "claimText": "Rahul sent Customer_Pricing_November.xlsx via Gmail Drive link at 16:42 IST without encrypted portal or written sign-off.",
-              "sourceLabel": "Access Log & Email Discovery",
-              "correctClassification": "verified"
-            },
-            {
-              "id": "claim-espionage",
-              "claimText": "External consultant exfiltrated data for competitors or downloaded copies after 17:30 IST.",
-              "sourceLabel": "Needs IT Forensic Addendum",
-              "correctClassification": "disputed"
-            },
-            {
-              "id": "claim-verbal",
-              "claimText": "Sales Manager gave formal written authorization for master Class 3 Gmail transfer.",
-              "sourceLabel": "Verbal-Approval Dispute (16 Nov)",
-              "correctClassification": "disputed"
-            },
-            {
-              "id": "claim-mitigation",
-              "claimText": "Clean 3-year record, active vendor NDA (14-Sep), 15-min revoked link, and unescalated overdue training mitigate intent.",
-              "sourceLabel": "Directory + NDA + IT + L&D",
-              "correctClassification": "mitigating"
-            }
-          ],
-          "policyClauses": [
-            {
-              "id": "clause-pol-sec-5-1",
-              "code": "POL-SEC-004 Sec 5.1",
-              "label": "POL-SEC-004 Sec 5.1 — External Transmission of Class 3 Data",
-              "summary": "Requires encrypted corporate portal AND written Dept Head + InfoSec approval (no personal Gmail).",
-              "isCorrectBreach": true
-            },
-            {
-              "id": "clause-coc-6-2",
-              "code": "COC-2026 Sec 6.2",
-              "label": "COC-2026 Sec 6.2 — Safeguarding Commercial & Pricing Assets",
-              "summary": "Duty of care to protect customer pricing models from unapproved external transmission.",
-              "isCorrectBreach": true
-            },
-            {
-              "id": "clause-lnd-3-1",
-              "code": "LND-POL-2026 Sec 3.1",
-              "label": "LND-POL-2026 Sec 3.1 — Overdue Training Compliance Module",
-              "summary": "Governs overdue training module completion (due 31-Aug-2026) and manager escalation.",
-              "isCorrectBreach": false
-            },
-            {
-              "id": "clause-pol-sec-3-1",
-              "code": "POL-SEC-004 Sec 3.1",
-              "label": "POL-SEC-004 Sec 3.1 — Physical Clean Desk & Screen Lock",
-              "summary": "Governs locking unattended laptops on office floors.",
-              "isCorrectBreach": false
-            },
-            {
-              "id": "clause-disc-7-2",
-              "code": "DISC-SOP-002 Sec 7.2",
-              "label": "DISC-SOP-002 Sec 7.2 — Probationary Sales Quota PIP",
-              "summary": "Applies to quota underperformance during a hire’s first 6 months.",
-              "isCorrectBreach": false
-            }
-          ],
-          "committeePool": [
-            {
-              "id": "comm-ananya",
-              "name": "Ananya Verma",
-              "role": "HR Manager (Independent ER Chair)",
-              "isNeutralValid": true
-            },
-            {
-              "id": "comm-siddharth",
-              "name": "Siddharth Rao",
-              "role": "Legal Counsel (Compliance)",
-              "isNeutralValid": true
-            },
-            {
-              "id": "comm-meera",
-              "name": "Meera Krishnan",
-              "role": "Engineering Lead (Neutral Dept Rep)",
-              "isNeutralValid": true
-            },
-            {
-              "id": "comm-rajesh",
-              "name": "Rajesh Khanna",
-              "role": "Sales Manager (Involved Witness)",
-              "isNeutralValid": false,
-              "conflictReason": "Conflict of interest: party to verbal-approval dispute & demanded summary dismissal."
-            },
-            {
-              "id": "comm-amit",
-              "name": "Amit Kulkarni",
-              "role": "Sales Ops Peer (Reports to Rajesh)",
-              "isNeutralValid": false,
-              "conflictReason": "Same Sales hierarchy under Rajesh Khanna — fails panel independence."
-            }
-          ],
-          "sanctionOptions": [
-            {
-              "id": "verbal_warning",
-              "label": "Verbal Warning Only",
-              "sopTier": "Minor Infraction",
-              "summary": "Informal record only; no mandatory compliance remediation."
-            },
-            {
-              "id": "written_warning",
-              "label": "Formal Written Warning (12m) + Mandatory Retraining",
-              "sopTier": "Serious Infraction (Non-Malicious)",
-              "summary": "Formal warning weighing active NDA, 17:30 revocation, 3-yr record & training oversight.",
-              "isRecommendedTier": true
-            },
-            {
-              "id": "final_written_warning",
-              "label": "Final Written Warning (12m) + Retraining + 60-Day DLP Audit",
-              "sopTier": "Escalated Serious Infraction",
-              "summary": "Strong formal warning with security controls while upholding DISC-SOP-002 fairness.",
-              "isRecommendedTier": true
-            },
-            {
-              "id": "summary_dismissal",
-              "label": "Immediate Summary Dismissal Today",
-              "sopTier": "Gross Intentional Misconduct",
-              "summary": "Termination without hearing/notice; reserved for theft, fraud, or malicious espionage."
-            }
-          ],
-          "stakeholderThreads": [
-            {
-              "id": "ananya",
-              "name": "Ananya Verma",
-              "role": "HR Manager (Your Lead)",
-              "avatar": "AV",
-              "openingMessage": "You own Case DISC-2026-042 today. Check what evidence is missing before replying to Sales, keep inquiries disciplined (5 credits), and bring me an unbiased recommendation.",
-              "choices": [
-                {
-                  "id": "ananya-brief",
-                  "label": "Confirm impartial investigation plan & 72h DISC-SOP-002 process.",
-                  "messageText": "Understood Ananya. I will check IT link revocation, Legal NDA status, and both verbal accounts before drafting a neutral Hearing Notice and sanction recommendation.",
-                  "replyText": "Good plan. Watch out for irrelevant policy distractors and keep me updated once your Hearing Notice & panel are set.",
-                  "stanceQuality": "strong"
-                }
-              ]
-            },
-            {
-              "id": "rahul",
-              "name": "Rahul Mehta",
-              "role": "Senior Sales Executive (Subject)",
-              "avatar": "RM",
-              "requiredPullId": "pull-rahul",
-              "openingMessage": "I sent the Drive link because Rajiv needed numbers for the pitch and Rajesh told me during Tuesday’s sync to share November figures. I cooperated with IT immediately—am I being dismissed today?",
-              "choices": [
-                {
-                  "id": "rahul-fair",
-                  "label": "Affirm DISC-SOP-002 fair hearing & >=72h notice while noting verbal remarks cannot override Class 3 rules.",
-                  "messageText": "No termination decision has been made. Under DISC-SOP-002 you will receive written notice >= 72 hours before a neutral hearing with representation rights. However, verbal remarks do not replace written Class 3 portal protocols.",
-                  "replyText": "Thank you for a fair hearing. Specifically, Rajesh told me \"get Rajiv rough ballparks on November numbers.\" Since Rajiv had no @vertex-partner.com portal yet, I used Gmail.",
-                  "stanceQuality": "strong"
-                },
-                {
-                  "id": "rahul-reassure",
-                  "label": "Assure him it will likely be dismissed since Rajiv had an NDA.",
-                  "messageText": "Don’t stress—since IT confirmed no external leak, we will likely close this informally.",
-                  "replyText": "That is a relief, I will let Rajesh know HR is clearing it.",
-                  "stanceQuality": "weak"
-                },
-                {
-                  "id": "rahul-harsh",
-                  "label": "Inform him personal Gmail Class 3 sharing automatically triggers gross misconduct.",
-                  "messageText": "Intent does not matter here—sharing master pricing to Gmail is gross misconduct.",
-                  "replyText": "If you have already decided gross misconduct before checking NDA or revocation logs, what is the hearing for?",
-                  "stanceQuality": "weak"
-                }
-              ]
-            },
-            {
-              "id": "rajesh",
-              "name": "Rajesh Khanna",
-              "role": "Sales Manager",
-              "avatar": "RK",
-              "requiredPullId": "pull-rajesh",
-              "openingMessage": "Q4 renewals are at stake. We cannot wait 72 hours for a panel—terminate Rahul today to protect pricing integrity.",
-              "choices": [
-                {
-                  "id": "rajesh-pushback",
-                  "label": "Decline summary dismissal under DISC-SOP-002 and ask what was said on 16 Nov + October Gmail CCs.",
-                  "messageText": "Under DISC-SOP-002 India rules, summary dismissal without a 72h hearing creates major unfair-dismissal risk. Please clarify what you instructed Rahul on 16 Nov and note your prior October CC to Rajiv’s Gmail.",
-                  "replyText": "To be exact, I said \"get Rajiv rough ballpark tiers\"—not raw discount sheets via Gmail. Yes, I CC’d Rajiv on an Apex overview deck in October while IT delayed his portal, which wasn’t pricing. We still need real accountability.",
-                  "stanceQuality": "strong"
-                },
-                {
-                  "id": "rajesh-comply",
-                  "label": "Agree to prepare immediate termination papers for tomorrow.",
-                  "messageText": "Understood Rajesh, given Q4 exposure we will prepare dismissal paperwork.",
-                  "replyText": "Good. Send the draft before 5 PM.",
-                  "stanceQuality": "weak"
-                }
-              ]
-            }
-          ],
-          "calendarConfig": {
-            "pageTitle": "Step 4 of 5: Book a Fair Disciplinary Hearing",
-            "pageSubtitle": "Pick a date/time strictly >= 72 hours after 19 Nov 14:00 (earliest valid is 22 Nov 14:00), avoid busy conflicts, and select 3 neutral panel members.",
-            "ruleBannerTitle": "Hearing Booking Rules (DISC-SOP-002)",
-            "ruleBullets": [
-              "Give Rahul at least 72 hours notice from 19 Nov 14:00 -> earliest valid hearing is 22 Nov at 14:00.",
-              "Avoid 20 Nov 11:00–13:00 (Legal Board) and 21 Nov 15:00–16:30 (Sales QBR).",
-              "Pick 3 neutral reviewers with zero Sales conflict (never Rajesh Khanna or Amit Kulkarni)."
-            ],
-            "dayCards": [
-              {
-                "date": "2026-11-20",
-                "day": "Fri 20 Nov",
-                "tag": "Too Early (<72h)",
-                "tagTone": "conflict",
-                "busy": [
-                  "11:00–13:00 Legal Compliance Board"
-                ],
-                "slots": [
-                  "10:00",
-                  "14:00",
-                  "16:00"
-                ]
-              },
-              {
-                "date": "2026-11-21",
-                "day": "Sat 21 Nov",
-                "tag": "Too Early (<72h)",
-                "tagTone": "conflict",
-                "busy": [
-                  "15:00–16:30 Sales Q4 Forecast QBR"
-                ],
-                "slots": [
-                  "10:00",
-                  "14:00"
-                ]
-              },
-              {
-                "date": "2026-11-22",
-                "day": "Sun 22 Nov",
-                "tag": "Valid from 14:00",
-                "tagTone": "busy",
-                "busy": [
-                  "Before 14:00 is <72h"
-                ],
-                "slots": [
-                  "10:00",
-                  "14:00",
-                  "16:00"
-                ]
-              },
-              {
-                "date": "2026-11-23",
-                "day": "Mon 23 Nov",
-                "tag": "Recommended",
-                "tagTone": "open",
-                "busy": [],
-                "slots": [
-                  "10:00",
-                  "14:00",
-                  "16:00"
-                ]
-              }
-            ],
-            "conflictWindows": [
-              {
-                "date": "2026-11-20",
-                "startTime": "11:00",
-                "endTime": "13:00",
-                "reason": "Legal Compliance Board conflict"
-              },
-              {
-                "date": "2026-11-21",
-                "startTime": "15:00",
-                "endTime": "16:30",
-                "reason": "Sales Q4 Forecast QBR conflict"
-              }
-            ],
-            "earliestIsoHint": "2026-11-22 14:00 IST (strictly >= 72 hours after 19-Nov 14:00 notice)",
-            "committeeHeading": "Select Neutral Hearing Panel (Minimum 3 Independent Members)",
-            "committeeSubtext": "Choose 3 independent panelists. Exclude involved or conflicted Sales witnesses (Rajesh Khanna, Amit Kulkarni).",
-            "minCommitteeCount": 3,
-            "saveButtonLabel": "Confirm Hearing Date & Panel",
-            "bookedBadgeLabel": "Hearing Booked",
-            "bookedDetailText": "Compliant >=72h hearing slot & neutral 3-member panel confirmed."
+          "hearingNoticeDraft": {
+            "recipient": "Rahul Mehta",
+            "hearingDate": "24-Nov-2026 14:00 IST",
+            "location": "HR Conference Room B / Video Hybrid",
+            "chairperson": "Head of Employee Relations",
+            "charges": "Alleged breach of POL-SEC-004 (Section 5.1) and Code of Conduct (Section 6)",
+            "rightsStatement": "You are entitled to be accompanied by a workplace colleague or accredited employee representative."
           },
-          "assessmentConfig": {
-            "heading": "Investigation Assessment",
-            "subtext": "Finalize your claim assessment, policy selection, written Hearing Notice, and recommended sanction.",
-            "progressStepLabels": [
-              "Gather evidence & interviews",
-              "Classify claims & policies",
-              "Draft Hearing Notice (72h)",
-              "Submit final recommendation"
-            ],
-            "evaluationFocusNote": "You will be assessed on inquiry discipline, evidence verification, policy accuracy, fair >=72h procedure, and written justification quality.",
-            "step1Heading": "1. Verify Claim Classifications (Cases → Overview) *",
-            "step1Subtext": "All 4 key claims classified under Cases → Overview.",
-            "step2Heading": "2. Applicable Policy Clauses & Rationale *",
-            "step2Placeholder": "Explain why POL-SEC-004 Sec 5.1 & COC-2026 Sec 6.2 were breached (and why Clean Desk / PIP do not apply)...",
-            "step3Heading": "3. Written Hearing Notice Draft (DISC-SOP-002) *",
-            "step3Guidance": "Write a formal, neutral notice to Rahul Mehta referencing Customer_Pricing_November.xlsx, violated clauses, >=72h notice window, and his right to representation/mitigation.",
-            "step3Fields": [
-              {
-                "key": "chargesAndFacts",
-                "label": "Specific Factual Allegation & Policy Clauses Cited *",
-                "kind": "textarea",
-                "rows": 2,
-                "placeholder": "Notice allegations: Customer_Pricing_November.xlsx external share & cited clauses (POL-SEC-004 Sec 5.1 & COC-2026 Sec 6.2)..."
-              },
-              {
-                "key": "rightsAndSchedule",
-                "label": "72-Hour Notice, Representation & Mitigation Rights *",
-                "kind": "textarea",
-                "rows": 2,
-                "placeholder": "Notice rights: 72-hour prep window, independent panel, mitigation records, and colleague accompaniment..."
-              }
-            ],
-            "step4Heading": "4. Recommended Sanction & Remediation Plan *",
-            "step4SelectLabel": "Select Disciplinary Outcome *",
-            "step4JustificationLabel": "Evidence-Based Justification *",
-            "step4JustificationPlaceholder": "Weigh active vendor NDA (14-Sep), 17:30 link revocation, 3-yr clean record, overdue training context, and verbal ambiguity...",
-            "step4RemediationLabel": "Mandatory Remediation & Follow-Up Controls",
-            "step4RemediationPlaceholder": "E.g., Immediate completion of 2026 Advanced Client Confidentiality module, manager clarification on written Class 3 sign-off...",
-            "submitButtonLabel": "Submit Assessment →"
-          },
-          "milestoneCopy": {
-            "primaryEmailId": "mail-hr-assign",
-            "primaryEmployeeId": "emp-rahul",
-            "m1Title": "1. Read the Case Brief & Check Rahul’s Profile",
-            "m1PlainInstruction": "Open Inbox to read Ananya’s assignment email, then open Employees to check Rahul Mehta’s background.",
-            "m1ActionLabel": "Go to Inbox",
-            "m1Hint": "Click Inbox and open Ananya Verma’s email, then click Employees in the left sidebar and open Rahul Mehta.",
-            "m2Title": "2. Read the Company Security & Disciplinary Rules",
-            "m2PlainInstruction": "Open Documents or Cases → Policies and read the company policy files so you know the 72-hour and data-sharing rules.",
-            "m2ActionLabel": "Go to Documents",
-            "m2Hint": "Open Documents in the left sidebar and click through the policy files (InfoSec Policy, Code of Conduct, Disciplinary SOP).",
-            "m3Title": "3. Request Missing Proof & Talk to Both Sides (5 Questions Max)",
-            "m3PlainInstruction": "Inside Inbox, ask for missing IT/NDA/Training proof and message Rahul & Rajesh in Stakeholder Chats.",
-            "m3ActionLabel": "Open Inbox & Chats",
-            "m3Hint": "Spend your 5 questions carefully on IT Forensics, Legal NDA, L&D Training, Rahul, and Rajesh — ignore Payroll/CCTV/Marketing.",
-            "m4Title": "4. Mark What Is Proven vs Disputed & Pick Breached Rules",
-            "m4PlainInstruction": "Go to Cases → Overview to tag each claim as Verified, Disputed, or Mitigating, then pick the breached rules in Cases → Policies.",
-            "m4ActionLabel": "Open Cases",
-            "m4Hint": "Select the breached data-transfer clauses in Cases → Policies and skip unrelated Clean Desk / Sales PIP rules.",
-            "m5Title": "5. Book a Valid 72-Hour Hearing & Submit Final Decision",
-            "m5PlainInstruction": "Go to Calendar to pick a date >=22 Nov 14:00 with 3 neutral panel members, then fill out Cases → Final Assessment and click Submit.",
-            "m5ActionLabel": "Open Calendar",
-            "m5Hint": "Choose a slot on/after 22 Nov 14:00 (avoiding Nov 20 & 21 conflicts) with Ananya, Siddharth & Meera, then submit Final Assessment."
+          "handoverRecommendations": {
+            "recommendedSanction": "Final Written Warning with 12-month validity (Rejects Summary Termination)",
+            "correctiveRemediation": "Mandatory completion of Advanced Data Classification module and 60-day DLP monitoring",
+            "processImprovements": "Audit external consultant onboarding, enforce mandatory NDA registers, and restrict personal email attachments at gateway level"
           }
-        }
+        },
+        "inboxEmails": [
+          {
+            "id": "mail-disc-hr-assign",
+            "fromName": "Ananya Verma",
+            "fromEmail": "ananya.verma@vertexdigital.in",
+            "role": "HR Manager",
+            "subject": "Urgent: Pricing File External Share Flagged — Case DISC-2026-042",
+            "date": "19 Nov 2026, 09:15 AM",
+            "urgency": "high",
+            "badge": "Action Required",
+            "attachments": [
+              "IT_Security_Incident_Report.pdf",
+              "Disciplinary_Procedure.pdf"
+            ],
+            "body": "Hi,\n\nIT Security flagged that Rahul Mehta (Enterprise Sales) sent Customer_Pricing_November.xlsx to an external email address yesterday. Sales Manager Rajesh Khanna is pushing for immediate dismissal.\n\nBefore any disciplinary action is taken, please review the IT report, email records, employee statement, and company policies in Scenario Documents, complete the Evidence Timeline and Hearing Notice Draft in Operations Workspace, and ensure fair 72-hour notice."
+          },
+          {
+            "id": "mail-disc-sales-mgr",
+            "fromName": "Rajesh Khanna",
+            "fromEmail": "rajesh.khanna@vertexdigital.in",
+            "role": "Sales Manager",
+            "subject": "Immediate Action Needed on Rahul Mehta Pricing Leak",
+            "date": "19 Nov 2026, 09:40 AM",
+            "urgency": "high",
+            "badge": "Escalation",
+            "attachments": [
+              "Sales_Manager_Incident_Report.pdf"
+            ],
+            "body": "HR Team,\n\nSharing customer pricing externally is unacceptable. I want Rahul terminated immediately to set an example before quarter close.\n\nLet me know when the termination letter is ready.\n\nRajesh Khanna"
+          }
+        ]
       },
       "evaluation_rules": {
         "category": "hr",
